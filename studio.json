@@ -1,0 +1,36 @@
+{
+  "ten_xuong": "",
+  "linh_vuc": "Vlog gia đình ~30 giây cho bố mẹ có con nhỏ: khoảnh khắc thường ngày và mẹo nuôi con, màu nhẹ nhàng trong sáng",
+  "language": "vi",
+  "chu_kenh": {
+    "mo_ta": "",
+    "xung_ho": ""
+  },
+  "kenh_mau": [],
+  "content_plan_sheet_id": "",
+  "video": {
+    "khung": "1080x1920",
+    "do_dai_giay": [
+      25,
+      35
+    ],
+    "hook_giay": 3,
+    "y_chinh": "2-3",
+    "the_loai": "vlog gia đình"
+  },
+  "caption": {
+    "hashtag_mac_dinh": [
+      "#vloggiadinh",
+      "#nuoiconnho",
+      "#chamcon",
+      "#giadinhnho"
+    ]
+  },
+  "drive": {
+    "goc": "",
+    "ke_hoach": "",
+    "final_video": ""
+  },
+  "ban_do_url": "",
+  "doi_tuong": "Bố mẹ có con nhỏ (0–8 tuổi)"
+}

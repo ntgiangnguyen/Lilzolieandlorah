@@ -1,30 +1,45 @@
-# Style dựng video
+# Style dựng video — Vlog gia đình
 
-> Mặc định: talking-head / b-roll + đồ hoạ scrapbook. Câu lệnh khởi tạo có thể đổi theo video mẫu của bạn.
+> Video ~30 giây cho **bố mẹ có con nhỏ**. Màu **nhẹ nhàng, trong sáng**: sáng, thoáng, hơi ấm, tông pastel. Chủ kênh góp ý gì thì ghi tiếp vào đây.
 
-## Khung hình
-- 1080×1920, 30fps, dài đúng bằng voice.
-- **Cảnh theo thứ tự thời gian quay** (xem `creation_time` bằng ffprobe): chạy hết clip này rồi mới sang clip khác,
-  **không cắt xen kẽ**, không quay lại clip cũ. Chỉ cắt ở ranh giới câu (lấy từ `transcript.json`); bỏ bớt phần đầu/cuối clip nếu dư.
-- Mỗi clip zoom chậm 7% suốt đoạn cho đỡ tĩnh.
+## Khung hình & nhịp
+- 1080×1920, 30fps, dài đúng bằng voice (mục tiêu 25–35s).
+- **Hook 0–3s**: mở bằng khoảnh khắc đẹp/đáng yêu nhất. Được lấy cảnh này từ giữa video (ngoại lệ duy nhất của quy tắc thứ tự quay). Chữ hook hiện ngay từ khung đầu, giữ yên tới ~3s.
+- Sau hook: cảnh **theo thứ tự quay** (`creation_time` bằng ffprobe), không quay lại cảnh cũ (trừ cảnh hook).
+- Nhịp vlog: mỗi cảnh **2–4 giây**, cắt ở ranh giới câu/cụm từ (từ `transcript.json`). Không giữ cảnh nào quá 5s.
+- Không zoom gắt; chuyển cảnh cắt thẳng, nhẹ nhàng (không hiệu ứng xoay/lắc).
 
 ## Màu
-**Không làm đẹp mặt / chỉnh dáng tự động** (đã thử, kết quả không đẹp). Chủ kênh tự chỉnh source trước khi up nếu cần.
-Toàn khung chỉ chỉnh nhẹ: brightness +0.015, saturation 1.06, contrast 1.03.
+**Không làm đẹp mặt / chỉnh dáng tự động.** Không làm mịn da trẻ.
+Toàn khung chỉnh nhẹ cho sáng & trong (đã đặt trong `pipeline/make_video.sh`):
+brightness +0.035, contrast 0.96, saturation 0.97, gamma 1.05, ấm nhẹ (đỏ +, xanh dương −). Không để cháy sáng mảng trắng; cảnh tối thì báo chủ kênh thay vì đẩy sáng quá.
+
+## Bảng màu đồ hoạ (pastel)
+| Vai trò | Màu |
+|---|---|
+| Nền giấy / thẻ | kem `#fffaf3` |
+| Nhấn chính | hồng phấn `#f7c6c7` |
+| Nhấn phụ | xanh bạc hà `#cdeee0`, xanh trời nhạt `#cfe6fb` |
+| Highlight | vàng bơ `#fde9a8` |
+| Chữ đậm | nâu ấm `#5a4636` (không dùng đen tuyền) |
+| Nhấn "lưu ý" | hồng đất `#e08a8a` (không dùng đỏ gắt) |
 
 ## Đồ hoạ (`pipeline/gfx/lib.py`)
-- **Hook**: chữ viết tay (Dancing Script) + tiêu đề lớn Fraunces 800 màu kem `#f8eda0`. **Hiện đủ cả câu ngay từ 0s** (dùng `t0` âm, không reveal từng chữ) để người xem biết ngay nội dung.
-- **Giấy ghi chú** dán băng keo, giấy xé (`paper(..., cls="paper torn")`), chữ tay Patrick Hand, chữ đánh máy IBM Plex Mono.
-- **Nhãn highlight vàng** + **ngôi sao đánh số** cho từng ý (`star(n)` + `label lg`).
-- **Gạch ngang** `S(t, text)` khi nói điều sai / kém hiệu quả; **highlight** `H(t, text)` cho từ khoá đúng.
-- Số liệu to: `num red` / `num grey`.
-- Giấy nhớ vàng có dòng kẻ cho danh sách N ý.
-- Đặt đồ hoạ ở vùng **y 90–650** (trên đầu người), không che mặt. Xuất hiện đúng từ khoá (lấy mốc từ word timestamps).
-- **Phụ đề**: Fraunces italic 58px, 1–3 chữ/cụm, góc trái y≈1240, ẩn trong lúc hook.
+- **Hook**: tiêu đề lớn Fraunces 800 màu trắng kem, viền/bóng hồng nhạt mềm; dòng phụ chữ viết tay Dancing Script. Hiện đủ cả câu từ 0s (`t0` âm).
+- Ít đồ hoạ hơn video kiến thức: **1 thẻ / ý**, để khoảnh khắc gia đình là chính.
+- Thẻ giấy kem bo góc, băng keo pastel; nhãn highlight vàng bơ; sticker cute từ `assets/cute/` (PNG nền trong) cho cảm xúc (tim, sao, bong bóng).
+- Đặt đồ hoạ ở vùng **y 90–650**, không che mặt bố mẹ và bé.
+- **Phụ đề**: Fraunces italic 58px, trắng kem, bóng mềm, 1–3 chữ/cụm, y≈1240, ẩn trong lúc hook.
 
 ## Âm thanh
-highpass 80Hz → khử ồn → compressor → loudnorm −14 LUFS. Chưa có nhạc nền (chờ chủ kênh gửi nhạc).
-Hiệu ứng âm thanh có sẵn trong `assets/sounds/Sounds/` (pop khi đồ hoạ xuất hiện, swish khi chuyển, chime khi chốt ý) — dùng tiết chế, khớp đúng lúc hình xuất hiện.
+highpass 80Hz → khử ồn → compressor → loudnorm −14 LUFS.
+- Nhạc nền: nhẹ, vui, acoustic/ukulele/piano, thấp hơn voice nhiều (≈ −22 dB so với voice). Chỉ dùng nhạc chủ kênh gửi hoặc có giấy phép rõ ràng. Chưa có thì để trống.
+- Âm thanh gốc của bé (tiếng cười, nói ngọng) có thể giữ nhỏ dưới voice nếu dễ thương.
+- Hiệu ứng trong `assets/sounds/Sounds/`: pop khi sticker/thẻ xuất hiện, soft-slide khi chuyển ý, gentle-success khi kết. Tối đa 3–4 hiệu ứng / video.
 
-## Asset đồ hoạ có sẵn
-`assets/cute/` (Cute & Girly), `assets/workflow/` (Work & Workflow), `assets/animations/` (motion preset). Mở file Preview/Catalog HTML để xem.
+## Asset có sẵn
+`assets/cute/` (Cute & Girly), `assets/workflow/`, `assets/animations/` (motion preset). Mở file Preview/Catalog HTML để xem. Ghi asset đã dùng vào `style/bo-dung/asset-index.md`.
+
+## An toàn & riêng tư của trẻ
+- Che/làm mờ: biển số xe, số nhà, tên trường, đồng phục có logo, giấy tờ, màn hình có thông tin cá nhân.
+- Không dùng cảnh bé không mặc đồ, đang tắm lộ người, hoặc đang khóc quá mức.

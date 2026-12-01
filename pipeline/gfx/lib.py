@@ -1,4 +1,4 @@
-"""Thư viện đồ hoạ scrapbook (theo style video mẫu) + phụ đề từng cụm chữ.
+"""Thư viện đồ hoạ scrapbook pastel cho vlog gia đình + phụ đề từng cụm chữ.
 Mỗi project viết graphics.py: from lib import *; E = [...]; build(E, PROJECT_DIR)"""
 import json, os, glob, math, sys
 
@@ -30,7 +30,7 @@ def load_captions(transcript_path, lines_path, hide_before=0.0, total=None):
     return [c for c in caps if c[0] >= hide_before]
 
 
-def star(n, size=96, color="#f2c94c"):
+def star(n, size=96, color="#fde9a8"):
     pts = []
     import math
     for i in range(10):
@@ -38,7 +38,7 @@ def star(n, size=96, color="#f2c94c"):
         a = math.pi / 2 + i * math.pi / 5
         pts.append(f"{50 + r * math.cos(a):.1f},{50 - r * math.sin(a):.1f}")
     return (f'<div class="star" style="width:{size}px;height:{size}px">'
-            f'<svg viewBox="0 0 100 100"><polygon points="{" ".join(pts)}" fill="{color}" stroke="#3a2f1e" stroke-width="2.5" stroke-linejoin="round"/></svg>'
+            f'<svg viewBox="0 0 100 100"><polygon points="{" ".join(pts)}" fill="{color}" stroke="#8a6a52" stroke-width="2.5" stroke-linejoin="round"/></svg>'
             f'<span>{n}</span></div>')
 
 def el(t0, t1, x, y, html, rot=0, w=None, cls=""):
@@ -73,48 +73,48 @@ def build(E, caps, out_html):
     *{box-sizing:border-box}
     .el{position:absolute;opacity:0;transform-origin:50% 40%;will-change:transform}
     .hook{width:1080px}
-    .title{font-family:Fraunces;font-weight:800;font-size:132px;line-height:1;color:#f8eda0;text-align:center;
-      text-shadow:0 4px 18px rgba(0,0,0,.35),0 1px 0 rgba(0,0,0,.25);letter-spacing:-2px}
-    .script{font-family:Dancing;font-weight:600;font-size:64px;color:#fff;text-shadow:0 2px 10px rgba(0,0,0,.45)}
-    .paper{position:relative;background:#fbf6ea;padding:34px 38px 30px;border-radius:3px;
-      box-shadow:0 14px 30px rgba(0,0,0,.28),0 2px 4px rgba(0,0,0,.15);
+    .title{font-family:Fraunces;font-weight:800;font-size:132px;line-height:1;color:#fffaf3;text-align:center;
+      -webkit-text-stroke:3px #e39aa3;paint-order:stroke fill;text-shadow:0 6px 20px rgba(190,110,120,.55),0 2px 4px rgba(90,70,54,.3);letter-spacing:-2px}
+    .script{font-family:Dancing;font-weight:600;font-size:64px;color:#fff;text-shadow:0 0 3px rgba(170,100,110,.9),0 2px 10px rgba(150,90,100,.6)}
+    .paper{position:relative;background:#fffaf3;padding:34px 38px 30px;border-radius:18px;
+      box-shadow:0 12px 28px rgba(120,90,80,.18),0 2px 4px rgba(120,90,80,.10);
       background-image:repeating-linear-gradient(0deg,rgba(120,100,60,.035) 0 2px,transparent 2px 5px)}
     .paper.torn{clip-path:polygon(0 3%,6% 0,14% 2%,22% 0,31% 3%,40% 1%,52% 3%,61% 0,72% 2%,83% 0,92% 3%,100% 1%,99% 96%,92% 100%,81% 97%,70% 100%,58% 97%,47% 100%,36% 97%,24% 100%,13% 97%,4% 100%,0 97%)}
     .tape{position:absolute;top:-24px;left:50%;width:150px;height:46px;margin-left:-75px;transform:rotate(-4deg);
-      background:rgba(232,218,182,.82);box-shadow:0 1px 3px rgba(0,0,0,.12)}
-    .sticky{position:relative;background:#fbef8f;padding:40px 40px 26px;
-      background-image:repeating-linear-gradient(180deg,transparent 0 63px,rgba(90,120,200,.35) 63px 65px);
-      box-shadow:0 14px 30px rgba(0,0,0,.28)}
+      background:rgba(247,198,199,.85);box-shadow:0 1px 3px rgba(0,0,0,.12)}
+    .sticky{position:relative;background:#fff3c9;border-radius:14px;padding:40px 40px 26px;
+      background-image:repeating-linear-gradient(180deg,transparent 0 63px,rgba(150,190,230,.35) 63px 65px);
+      box-shadow:0 12px 28px rgba(120,90,80,.18)}
     .sticky .row{display:flex;align-items:center;gap:14px;height:66px}
-    .mono{font-family:Mono;font-weight:500;font-size:30px;color:#4a4237;letter-spacing:1px;text-transform:lowercase}
-    .hand{font-family:Hand;font-size:46px;color:#2c2620;line-height:1.15}
+    .mono{font-family:Mono;font-weight:500;font-size:30px;color:#7a6656;letter-spacing:1px;text-transform:lowercase}
+    .hand{font-family:Hand;font-size:46px;color:#5a4636;line-height:1.15}
     .hand.big{font-size:60px}
-    .serif{font-family:Fraunces;font-weight:700;font-size:72px;color:#2c2620;line-height:1.05}
-    .red{color:#c8433a}
+    .serif{font-family:Fraunces;font-weight:700;font-size:72px;color:#5a4636;line-height:1.05}
+    .red{color:#e08a8a}
     .num{font-family:Fraunces;font-weight:800;font-size:150px;line-height:1}
-    .num.grey{color:#8a8173}.num.red{color:#c8433a}
-    .label{display:inline-block;font-family:Mono;font-weight:500;font-size:34px;color:#2a2620;
-      background:linear-gradient(100deg,rgba(248,228,92,.0) 0,rgba(248,228,92,.95) 3%,rgba(248,228,92,.95) 97%,rgba(248,228,92,0) 100%);
-      padding:8px 22px;box-shadow:0 6px 14px rgba(0,0,0,.18)}
+    .num.grey{color:#a89a8c}.num.red{color:#e08a8a}
+    .label{display:inline-block;font-family:Mono;font-weight:500;font-size:34px;color:#5a4636;
+      background:#fde9a8;border-radius:999px;
+      padding:8px 26px;box-shadow:0 6px 14px rgba(120,90,80,.15)}
     .label.lg{font-size:40px;padding:10px 26px}
     .paper .label{font-size:30px;padding:4px 14px;margin-bottom:8px;box-shadow:none}
     .hdr{display:flex;align-items:center;gap:6px}
     .star{position:relative;flex:none;filter:drop-shadow(0 4px 6px rgba(0,0,0,.25))}
     .star svg{width:100%;height:100%}
     .star span{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;
-      font-family:Hand;font-size:46px;color:#3a2f1e;padding-top:4px}
+      font-family:Hand;font-size:46px;color:#5a4636;padding-top:4px}
     .sticky .star span{font-size:34px}
-    .tick{font-family:Hand;font-size:44px;color:#2f8a4e}
-    .cross{font-family:Hand;font-size:44px;color:#c8433a}
+    .tick{font-family:Hand;font-size:44px;color:#5fae8c}
+    .cross{font-family:Hand;font-size:44px;color:#e08a8a}
     .strike{position:relative;display:inline-block}
-    .strike::after{content:"";position:absolute;left:-4%;top:52%;height:7px;width:108%;background:#d2463c;border-radius:4px;
+    .strike::after{content:"";position:absolute;left:-4%;top:52%;height:7px;width:108%;background:#e08a8a;border-radius:4px;
       transform-origin:0 50%;transform:scaleX(var(--s,0)) rotate(-2deg)}
     .hl{position:relative;display:inline-block;z-index:0}
-    .hl::before{content:"";position:absolute;left:-6px;right:-6px;bottom:4%;height:46%;background:rgba(248,214,72,.85);z-index:-1;
+    .hl::before{content:"";position:absolute;left:-6px;right:-6px;bottom:4%;height:46%;background:rgba(253,233,168,.95);z-index:-1;
       transform-origin:0 50%;transform:scaleX(var(--s,0))}
     .rv{opacity:0}
-    #cap{position:absolute;left:70px;top:1240px;font-family:Fraunces;font-style:italic;font-weight:600;font-size:58px;color:#fffaf0;
-      text-shadow:0 2px 3px rgba(0,0,0,.55),0 0 18px rgba(0,0,0,.45);white-space:nowrap}
+    #cap{position:absolute;left:70px;top:1240px;font-family:Fraunces;font-style:italic;font-weight:600;font-size:58px;color:#fffaf3;
+      text-shadow:0 2px 3px rgba(90,70,54,.55),0 0 16px rgba(90,70,54,.35);white-space:nowrap}
     """
 
     js = """
