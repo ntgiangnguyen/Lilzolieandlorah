@@ -53,6 +53,26 @@ S = lambda t, inner: f'<span class="strike" data-t="{t}">{inner}</span>'
 H = lambda t, inner: f'<span class="hl" data-t="{t}">{inner}</span>'
 
 
+# ===== Helper cho style kết hợp theo bối cảnh =====
+PASTEL = {"hong": "#f7c6c7", "bacha": "#cdeee0", "troi": "#cfe6fb", "bo": "#fde9a8"}
+
+def heart(size=90, color="#f7c6c7"):
+    return (f'<div class="heart"><svg width="{size}" height="{size}" viewBox="0 0 24 24"><path d="M12 21s-7.5-4.6-9.6-9.1C.9 8.6 3 5 6.6 5'
+            f'c2.1 0 3.6 1.2 4.4 2.6C11.8 6.2 13.3 5 15.4 5 19 5 21.1 8.6 19.6 11.9 17.5 16.4 12 21 12 21z" fill="{color}" stroke="#fff" stroke-width="1.2"/></svg></div>')
+
+def pov(text):
+    """S5: chữ kiểu POV trên nền kem (dùng <br> để xuống dòng)."""
+    return f'<div class="pov"><span>{text}</span></div>'
+
+def glist(items, t0=None, step=0.35):
+    """S3: danh sách đánh số tròn pastel. items = ["...", ...]; t0 = mốc hiện dòng đầu (None = hiện cùng thẻ)."""
+    cols = list(PASTEL.values())
+    rows = []
+    for i, txt in enumerate(items):
+        row = f'<div class="gnum" style="background:{cols[i % 4]}">{i + 1}</div>{txt}'
+        rows.append(R(t0 + i * step, row, "grow") if t0 is not None else f'<div class="grow">{row}</div>')
+    return '<div class="glist">' + "".join(rows) + "</div>"
+
 
 def _ff(name, pat, weight, style="normal"):
     hits = glob.glob(f"{FONTS}/*/**/files/{pat}", recursive=True)
@@ -66,7 +86,8 @@ def build(E, caps, out_html):
     fonts = "".join(_ff(n, f"{fam}-{sub}-{w}-{st}.woff2", w, st)
                     for n, fam, w, st in [("Fraunces", "fraunces", 800, "normal"), ("Fraunces", "fraunces", 700, "normal"),
                                           ("Fraunces", "fraunces", 600, "italic"), ("Dancing", "dancing-script", 600, "normal"),
-                                          ("Hand", "patrick-hand", 400, "normal"), ("Mono", "ibm-plex-mono", 500, "normal")]
+                                          ("Hand", "patrick-hand", 400, "normal"), ("Mono", "ibm-plex-mono", 500, "normal"),
+                                          ("Baloo", "baloo-2", 800, "normal"), ("Baloo", "baloo-2", 700, "normal")]
                     for sub in ("vietnamese", "latin"))
     css = fonts + """
     html,body{margin:0;width:1080px;height:1920px;background:transparent;overflow:hidden}
@@ -113,7 +134,39 @@ def build(E, caps, out_html):
     .hl::before{content:"";position:absolute;left:-6px;right:-6px;bottom:4%;height:46%;background:rgba(253,233,168,.95);z-index:-1;
       transform-origin:0 50%;transform:scaleX(var(--s,0))}
     .rv{opacity:0}
-    #cap{position:absolute;left:70px;top:1240px;font-family:Fraunces;font-style:italic;font-weight:600;font-size:58px;color:#fffaf3;
+
+    /* ===== Style kết hợp theo bối cảnh (xem style/edit-style.md) ===== */
+    /* S5 POV / trend: chữ trên nền kem bo góc */
+    .pov{text-align:center}
+    .pov span{display:inline;font-family:Baloo;font-weight:800;font-size:70px;line-height:1.45;color:#5a4636;background:#fffaf3;
+      padding:6px 22px;border-radius:14px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+    .count{font-family:Mono;font-weight:500;font-size:30px;color:#fff;background:rgba(0,0,0,.35);border-radius:999px;padding:8px 22px}
+    /* S4 góc nhìn của bé: chữ tròn viền hồng + bong bóng thoại */
+    .pop{font-family:Baloo;font-weight:800;font-size:128px;line-height:.95;color:#fff;-webkit-text-stroke:10px #f19aa6;paint-order:stroke fill;
+      text-align:center;text-shadow:0 8px 0 rgba(241,154,166,.45)}
+    .pop.sm{font-size:84px;-webkit-text-stroke:8px #f19aa6}
+    .bubble{position:relative;background:#fff;border-radius:46px;padding:18px 38px;font-family:Baloo;font-weight:800;font-size:62px;color:#5a4636;
+      box-shadow:0 10px 24px rgba(0,0,0,.18)}
+    .bubble::after{content:"";position:absolute;left:70px;bottom:-34px;border:22px solid transparent;border-top:30px solid #fff}
+    .bubble.r::after{left:auto;right:70px}
+    .outline{font-family:Baloo;font-weight:800;font-size:62px;color:#fff;-webkit-text-stroke:6px #5a4636;paint-order:stroke fill}
+    /* S3 cẩm nang: thẻ tiêu đề, danh sách số tròn, nhãn địa điểm */
+    .guide{font-family:Baloo;font-weight:800;font-size:96px;line-height:1;color:#5a4636;background:#fffaf3;border-radius:28px;
+      padding:26px 36px 16px;box-shadow:0 14px 30px rgba(120,90,80,.25);text-align:center}
+    .guide b{background:linear-gradient(transparent 55%,#fde9a8 55%)}
+    .glist{background:#fffaf3;border-radius:28px;padding:22px 34px;box-shadow:0 14px 30px rgba(120,90,80,.25)}
+    .grow{display:flex;align-items:center;gap:20px;font-family:Baloo;font-weight:700;font-size:48px;color:#5a4636;height:84px}
+    .gnum{width:66px;height:66px;flex:none;border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:Baloo;font-weight:800;font-size:40px}
+    .loc{font-family:Baloo;font-weight:700;font-size:38px;color:#5a4636;background:#cdeee0;border-radius:999px;padding:10px 30px;white-space:nowrap}
+    /* S2 điện ảnh: chữ nghiêng mảnh, ngày tháng giãn chữ */
+    .cine{font-family:Fraunces;font-style:italic;font-weight:600;font-size:92px;color:#fff8ec;text-shadow:0 2px 18px rgba(60,40,20,.55);text-align:center}
+    .cine.sm{font-size:60px}
+    .cinem{font-family:Mono;font-weight:500;font-size:30px;color:#fff3e0;letter-spacing:8px;text-align:center;text-shadow:0 0 3px rgba(60,40,20,.85),0 1px 10px rgba(60,40,20,.7)}
+    .vignette{width:1080px;height:1920px;background:radial-gradient(ellipse at center,transparent 55%,rgba(40,25,10,.35) 100%)}
+    /* S1 nhật ký pastel: chữ ký tên bé + trái tim */
+    .heart svg{display:block;filter:drop-shadow(0 4px 6px rgba(120,90,80,.25))}
+    .flash{width:1080px;height:1920px;background:#fffaf3}
+        #cap{position:absolute;left:70px;top:1240px;font-family:Fraunces;font-style:italic;font-weight:600;font-size:58px;color:#fffaf3;
       text-shadow:0 2px 3px rgba(90,70,54,.55),0 0 16px rgba(90,70,54,.35);white-space:nowrap}
     """
 
@@ -127,6 +180,8 @@ def build(E, caps, out_html):
       for(const e of els){
         const t0=+e.dataset.t0,t1=+e.dataset.t1;
         if(t<t0-0.01||t>t1+0.01){e.style.opacity=0;continue}
+        if(e.classList.contains('static')){e.style.opacity=1;e.style.transform='none';continue}
+        if(e.classList.contains('fade')){e.style.opacity=Math.min(cl((t-t0)/0.25),cl((t1-t)/0.25));e.style.transform='none';continue}
         const a=cl((t-t0)/0.32), b=cl((t1-t)/0.22);
         const sc=(a<1?0.82+0.18*back(a):1)*(b<1?0.94+0.06*b:1);
         const wob=Math.sin((t-t0)*1.6)*0.6;

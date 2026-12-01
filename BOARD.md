@@ -8,3 +8,4 @@
 | Ngày | Agent | Việc |
 |---|---|---|
 | 2026-12-01 | khởi tạo | Đặt style vlog gia đình 30s (hook 3s, phụ huynh có con nhỏ, màu pastel trong sáng) |
+| 2026-12-01 | dung-video | Chốt style kết hợp 5 style theo bối cảnh; dựng demo 30s Playpie (chưa voice/nhạc) |

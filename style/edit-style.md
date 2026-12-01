@@ -9,6 +9,25 @@
 - Nhịp vlog: mỗi cảnh **2–4 giây**, cắt ở ranh giới câu/cụm từ (từ `transcript.json`). Không giữ cảnh nào quá 5s.
 - Không zoom gắt; chuyển cảnh cắt thẳng, nhẹ nhàng (không hiệu ứng xoay/lắc).
 
+## Style kết hợp theo bối cảnh (chủ kênh chọn 01/12/2026)
+Một video dùng cả 5 style. **Mỗi cảnh chọn style theo bối cảnh** của cảnh đó. Nền màu chung là pastel trong sáng (mục Màu). Mẫu hình: ảnh `5-style` đã gửi chủ kênh. Class/hàm trong `pipeline/gfx/lib.py`.
+
+| Bối cảnh của cảnh | Style | Đồ hoạ (lib.py) | Nhịp & âm thanh |
+|---|---|---|---|
+| **Hook 0–3s** là địa điểm / chuyến đi | S5 POV | `pov("POV: ...")` ở y≈200 | cảnh đẹp nhất (có thể quay chậm), không bị che mặt |
+| **Hook 0–3s** là khoảnh khắc của bé | S4 Góc nhìn bé | `.pop` chữ to + `.bubble` | cảnh cận biểu cảm bé, pop sound |
+| Tới nơi, giới thiệu địa điểm, mẹo cho bố mẹ | S3 Cẩm nang | `.guide`, `glist([...])`, `.loc` | 2–3s/cảnh, ít chữ, đọc kịp |
+| Lướt qua nhiều khu / nhiều hoạt động | S5 Cắt nhanh | `.count` "1/12" | 0,5–1s/cảnh theo nhịp nhạc, soft-slide |
+| Bé tự làm, biểu cảm, câu nói đáng yêu | S4 Góc nhìn bé | `.pop.sm`, `.bubble` (`.r` đuôi phải), `.outline` | 2–3s, pop khi bong bóng hiện |
+| Khoảnh khắc đẹp: trượt, bọt, nước, chị em ôm nhau | S2 Điện ảnh | `.cine`, `.cinem`, `.vignette` (class `fade`) | **quay chậm 0,25–0,5×** (source 120fps), màu ấm hơn, ít chữ |
+| Lời mẹ (you & I), cảm xúc, kết video | S1 Nhật ký pastel | `.script`, `.title`, `paper()`, `heart()` | end card "Zolie & Lorah" + câu hỏi kéo bình luận, chime |
+
+Quy tắc chung:
+- Không đặt 2 style cạnh nhau trong cùng 1 khung hình. Chuyển style theo cảnh, không chuyển giữa cảnh.
+- Tối đa 1 đoạn cắt nhanh (S5) và 1–2 đoạn quay chậm (S2) mỗi video 30s.
+- Chữ trên video bằng tiếng Anh, xưng "you & I". Tên bé chỉ dùng ở hook / end card khi đã biết bé nào là ai.
+- `edl.txt` có thêm cột 7 `speed` (vd `0.25` = chậm 4 lần; độ dài ra = dur / speed).
+
 ## Màu
 **Không làm đẹp mặt / chỉnh dáng tự động.** Không làm mịn da trẻ.
 Toàn khung chỉnh nhẹ cho sáng & trong (đã đặt trong `pipeline/make_video.sh`):
