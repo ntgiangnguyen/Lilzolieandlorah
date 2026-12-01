@@ -11,7 +11,7 @@ E.append(el(-1, 3.0, 80, 1230, pov("POV: you find the coolest<br>indoor playgrou
 # 3–8.5 · S3 Cẩm nang — biển Playpie y 640–800; đám đông xa y 960–1100
 E.append(el(3.0, 8.5, 60, 380, '<div class="guide">Rainy day plan<br>for <b>toddlers</b></div>', w=960))
 E.append(el(3.3, 5.5, 290, 1000, '<div class="loc">Playpie · family fun center</div>', rot=-2))
-E.append(el(5.6, 8.5, 110, 1230, glist(["Water play (raincoats provided)", "Foam truck wash", "Slides &amp; pretend play"], t0=5.8, step=0.45), w=860, rot=1))
+E.append(el(5.6, 8.5, 110, 1230, glist(["Foam truck wash", "Pretend hospital", "Play kitchen &amp; slides"], t0=5.8, step=0.45), w=860, rot=1))
 # 8.5–11.43 · S5 Cắt nhanh
 E.append(el(8.5, 11.43, 140, 520, pov("so much to explore"), w=800, cls="static"))
 for i in range(4):
@@ -20,7 +20,7 @@ for i in range(4):
 # 11.43–13.53 · S4 — mặt bé y≈640–960 bên trái
 E.append(el(11.5, 13.53, 0, 360, '<div class="pop">MY TURN!</div>', w=1080))
 E.append(el(11.6, 13.53, 860, 620, heart(80, PASTEL["hong"]), rot=14))
-E.append(el(12.0, 13.53, 70, 1400, '<div class="outline">a <span style="color:#fde9a8">tiny</span> water scientist</div>'))
+E.append(el(12.0, 13.53, 70, 1400, '<div class="outline">a <span style="color:#fde9a8">tiny</span> explorer</div>'))
 E.append(el(12.7, 13.53, 600, 1060, '<div class="bubble">ta-daaa!</div>', rot=-4))
 # 13.53–17.53 · S2 quay chậm — mặt y≈630–800 → chữ y≈930–1100
 E.append(el(13.53, 17.53, 0, 0, '<div class="vignette"></div>', cls="fade"))

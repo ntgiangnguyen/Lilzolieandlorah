@@ -29,6 +29,7 @@ Câu hook phải khớp với hình 3 giây đầu và **hiện chữ ngay từ 
 - Không phán xét cách nuôi con của người khác, không gây lo âu, không so sánh con.
 - Mẹo sức khoẻ, dinh dưỡng, giấc ngủ của trẻ: **phải có nguồn kiểm tra được** (WHO, AAP, Bộ Y tế, bệnh viện nhi…) ghi cuối script. Không chắc thì nói là kinh nghiệm riêng nhà mình.
 - Chuyện riêng của gia đình chưa chắc đúng → **[xác nhận]**.
+- **Không đoán hoạt động/thông tin địa điểm từ hình** (vd thấy bàn có vòi nước không có nghĩa là "water play"). Chỉ ghi hoạt động chủ kênh xác nhận; chưa chắc → **[xác nhận]**.
 - **An toàn của trẻ**: không nhắc tên trường, địa chỉ, lịch đưa đón cụ thể, thông tin y tế riêng của con.
 
 ## Đầu ra (mỗi video một mục trong Doc "Script đợt DD/MM")
