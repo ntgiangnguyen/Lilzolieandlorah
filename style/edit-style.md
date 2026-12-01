@@ -26,6 +26,7 @@ Quy tắc chung:
 - Không đặt 2 style cạnh nhau trong cùng 1 khung hình. Chuyển style theo cảnh, không chuyển giữa cảnh.
 - Tối đa 1 đoạn cắt nhanh (S5) và 1–2 đoạn quay chậm (S2) mỗi video 30s.
 - Chữ trên video bằng tiếng Anh, xưng "you & I". Tên bé chỉ dùng ở hook / end card khi đã biết bé nào là ai.
+- **Đoạn kết chậm lại** (chủ kênh dặn): cảnh cuối quay chậm 0,5×, dài ~4–5s; chữ end card hiện lần lượt cách nhau ~0,5s; 0,9s cuối mờ dần sang kem `#fffaf3`, âm thanh nhỏ dần ~1,4s. Video có thể dài tới ~32s.
 - `edl.txt` có thêm cột 7 `speed` (vd `0.25` = chậm 4 lần; độ dài ra = dur / speed).
 
 ## Màu

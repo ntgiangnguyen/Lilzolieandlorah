@@ -37,11 +37,12 @@ E.append(el(22.4, 24.43, 470, 620, '<div class="bubble r">next patient!</div>', 
 E.append(el(24.5, 26.83, 0, 600, '<div class="pop sm">Lorah\'s check-up</div>', w=1080))
 E.append(el(25.1, 26.83, 560, 900, '<div class="bubble">all good!</div>', rot=-4))
 E.append(el(25.0, 26.83, 120, 860, heart(80, PASTEL["bo"]), rot=-10))
-# 26.83–30.03 · S1 kết — 2 bé nhỏ ở đầu cầu trượt y≈510–800 → mọi chữ đặt dưới y 860
-E.append(el(26.9, 30.03, 120, 880, paper('<div class="hand big">would you take your little ones here?</div>'), rot=-2, w=840))
-E.append(el(27.1, 30.03, 110, 1210, '<div class="script">a little day out with</div>', rot=-4))
-E.append(el(27.2, 30.03, 0, 1290, '<div class="title" style="font-size:140px;line-height:.95">Zolie &amp; Lorah</div>', w=1080))
-E.append(el(27.4, 30.03, 860, 1180, heart(100, PASTEL["hong"]), rot=12))
-E.append(el(27.5, 30.03, 90, 1440, heart(64, PASTEL["bacha"]), rot=-14))
+# 26.83–31.63 · S1 kết, quay chậm 0.5× — 2 bé nhỏ ở đầu cầu trượt y≈510–800 → mọi chữ đặt dưới y 860. Chữ hiện thong thả, cuối mờ dần.
+T = 31.63
+E.append(el(27.3, T, 120, 880, paper('<div class="hand big">would you take your little ones here?</div>'), rot=-2, w=840))
+E.append(el(28.1, T, 110, 1210, '<div class="script">a little day out with</div>', rot=-4))
+E.append(el(28.6, T, 0, 1290, '<div class="title" style="font-size:140px;line-height:.95">Zolie &amp; Lorah</div>', w=1080))
+E.append(el(29.2, T, 860, 1180, heart(100, PASTEL["hong"]), rot=12))
+E.append(el(29.5, T, 90, 1440, heart(64, PASTEL["bacha"]), rot=-14))
 
 build(E, [], os.path.join(sys.argv[1], "overlay.html"))
