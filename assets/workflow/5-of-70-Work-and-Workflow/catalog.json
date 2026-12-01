@@ -1,0 +1,92 @@
+[
+  {
+    "id": 51,
+    "name": "Office App Icon Set",
+    "category": "Office tools",
+    "slug": "51-office-app-icon-set",
+    "collection": "Work & Workflow",
+    "version": "3.0",
+    "kind": "graphical element",
+    "preview": "5-of-70-Work-and-Workflow-Preview-v3.html",
+    "png": "PNG/51-office-app-icon-set.png",
+    "svg": "SVG/51-office-app-icon-set.svg",
+    "formats": [
+      "PNG",
+      "SVG",
+      "HTML"
+    ],
+    "usage": "Six original generic office icons presented as one coordinated set. Ungroup SVG to use individual icons; the set counts as one library element."
+  },
+  {
+    "id": 52,
+    "name": "Project Folder Stack",
+    "category": "File organization",
+    "slug": "52-project-folder-stack",
+    "collection": "Work & Workflow",
+    "version": "3.0",
+    "kind": "graphical element",
+    "preview": "5-of-70-Work-and-Workflow-Preview-v3.html",
+    "png": "PNG/52-project-folder-stack.png",
+    "svg": "SVG/52-project-folder-stack.svg",
+    "formats": [
+      "PNG",
+      "SVG",
+      "HTML"
+    ],
+    "usage": "Edit the example labels in the SVG or HTML; place the transparent PNG over light footage."
+  },
+  {
+    "id": 53,
+    "name": "Save Status Card",
+    "category": "File actions",
+    "slug": "53-save-status-card",
+    "collection": "Work & Workflow",
+    "version": "3.0",
+    "kind": "graphical element",
+    "preview": "5-of-70-Work-and-Workflow-Preview-v3.html",
+    "png": "PNG/53-save-status-card.png",
+    "svg": "SVG/53-save-status-card.svg",
+    "formats": [
+      "PNG",
+      "SVG",
+      "HTML"
+    ],
+    "usage": "Edit the example labels in the SVG or HTML; place the transparent PNG over light footage."
+  },
+  {
+    "id": 54,
+    "name": "Mouse Click Gesture Set",
+    "category": "Demo controls",
+    "slug": "54-mouse-click-gesture-set",
+    "collection": "Work & Workflow",
+    "version": "3.0",
+    "kind": "graphical element",
+    "preview": "5-of-70-Work-and-Workflow-Preview-v3.html",
+    "png": "PNG/54-mouse-click-gesture-set.png",
+    "svg": "SVG/54-mouse-click-gesture-set.svg",
+    "formats": [
+      "PNG",
+      "SVG",
+      "HTML"
+    ],
+    "usage": "Edit the example labels in the SVG or HTML; place the transparent PNG over light footage."
+  },
+  {
+    "id": 55,
+    "name": "File Flow Pipeline",
+    "category": "File workflows",
+    "slug": "55-file-flow-pipeline",
+    "collection": "Work & Workflow",
+    "version": "3.0",
+    "kind": "graphical element",
+    "preview": "5-of-70-Work-and-Workflow-Preview-v3.html",
+    "png": "PNG/55-file-flow-pipeline.png",
+    "svg": "SVG/55-file-flow-pipeline.svg",
+    "formats": [
+      "PNG",
+      "SVG",
+      "HTML"
+    ],
+    "usage": "Edit the example labels in the SVG or HTML; place the transparent PNG over light footage."
+  }
+]

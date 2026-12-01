@@ -1,0 +1,47 @@
+[
+  {
+    "id": "12-highlight-it",
+    "name": "Highlight It",
+    "category": "Callouts",
+    "description": "Original hand-drawn marker lettering over a translucent yellow swipe.",
+    "svg": "Vector/12-highlight-it.svg",
+    "png": "Vector/12-highlight-it.png",
+    "html": "Vector/12-highlight-it.html"
+  },
+  {
+    "id": "21-paper-unfold",
+    "name": "Open Me Note",
+    "category": "Paper & Notes",
+    "description": "A folded paper note opens to reveal editable words.",
+    "svg": "Vector/21-paper-unfold.svg",
+    "png": "Vector/21-paper-unfold.png",
+    "html": "Vector/21-paper-unfold.html"
+  },
+  {
+    "id": "41-embroidered-patch-party",
+    "name": "Embroidered Patch Party",
+    "category": "Tactile sticker collections",
+    "description": "Six tactile embroidered patches: pink star, gold star, heart, smile flower, butterfly and shooting star.",
+    "png": "Raster/41-embroidered-patch-party.png",
+    "html": "Raster/41-embroidered-patch-party.html",
+    "source": "Generated original raster artwork using built-in image_gen; baked image text is not editable."
+  },
+  {
+    "id": "43-brunch-club",
+    "name": "Brunch Club",
+    "category": "Tactile sticker collections",
+    "description": "Iced latte, croissant, strawberries, pancakes, espresso and a pink scalloped napkin.",
+    "png": "Raster/43-brunch-club.png",
+    "html": "Raster/43-brunch-club.html",
+    "source": "Generated original raster artwork using built-in image_gen; baked image text is not editable."
+  },
+  {
+    "id": "45-fuzzy-good-things",
+    "name": "Fuzzy Good Things",
+    "category": "Tactile sticker collections",
+    "description": "Pink chenille lettering with cream felt backing and a tiny lavender heart.",
+    "png": "Raster/45-fuzzy-good-things.png",
+    "html": "Raster/45-fuzzy-good-things.html",
+    "source": "Generated original raster artwork using built-in image_gen; baked image text is not editable."
+  }
+]

@@ -1,0 +1,57 @@
+[
+  {
+    "id": 1,
+    "name": "soft-ui-click",
+    "category": "Clicks",
+    "use": "Quiet button selection",
+    "file": "Clicks/01-soft-ui-click.wav",
+    "duration": 0.12,
+    "peak_dbfs": -8,
+    "sample_rate": 48000,
+    "sha256": "f718b04a272276b95c5a6f9ac59199a8cc44f423fd1354693aa34ef5ec9cc1bb"
+  },
+  {
+    "id": 11,
+    "name": "bubble-pop",
+    "category": "Pops",
+    "use": "Thought bubble appears",
+    "file": "Pops/11-bubble-pop.wav",
+    "duration": 0.28,
+    "peak_dbfs": -8,
+    "sample_rate": 48000,
+    "sha256": "fbeff2ecb67d7780b66850f093451a799acc657807c5b3109d1a5ac7aa76e19c"
+  },
+  {
+    "id": 21,
+    "name": "soft-slide",
+    "category": "Swishes",
+    "use": "Slide a callout in",
+    "file": "Swishes/21-soft-slide.wav",
+    "duration": 0.45,
+    "peak_dbfs": -8,
+    "sample_rate": 48000,
+    "sha256": "ab41ef49b576a2c2dfe123c9b80f28ad570ddc97c4ba6b153a4ac97e2f3a30ad"
+  },
+  {
+    "id": 31,
+    "name": "gentle-success",
+    "category": "Chimes",
+    "use": "Complete a step",
+    "file": "Chimes/31-gentle-success.wav",
+    "duration": 1.0,
+    "peak_dbfs": -8,
+    "sample_rate": 48000,
+    "sha256": "e10540fabcba3139c00c143fc0ab852fd73fe0444058a4d2f86e7142007ab620"
+  },
+  {
+    "id": 41,
+    "name": "soft-impact",
+    "category": "Accents",
+    "use": "Land an important takeaway",
+    "file": "Accents/41-soft-impact.wav",
+    "duration": 0.5,
+    "peak_dbfs": -8,
+    "sample_rate": 48000,
+    "sha256": "a6e878b1c89bf13f679539796536bac003f8a9721e3d75b83486365aa40d6920"
+  }
+]
