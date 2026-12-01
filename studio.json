@@ -4,7 +4,17 @@
   "language": "vi",
   "chu_kenh": {
     "mo_ta": "Mẹ của 2 bé Zolie và Lorah",
-    "xung_ho": "you & I"
+    "xung_ho": "you & I",
+    "con": [
+      {
+        "ten": "Zolie",
+        "mo_ta": "bé lớn (tóc thắt bím, mái bằng)"
+      },
+      {
+        "ten": "Lorah",
+        "mo_ta": "bé nhỏ"
+      }
+    ]
   },
   "kenh_mau": [],
   "content_plan_sheet_id": "",

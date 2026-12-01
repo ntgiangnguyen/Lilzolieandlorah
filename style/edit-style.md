@@ -51,7 +51,8 @@ brightness +0.035, contrast 0.96, saturation 0.97, gamma 1.05, ấm nhẹ (đỏ
 - **Phụ đề**: Fraunces italic 58px, trắng kem, bóng mềm, 1–3 chữ/cụm, y≈1240, ẩn trong lúc hook.
 
 ## Âm thanh
-highpass 80Hz → khử ồn → compressor → loudnorm −14 LUFS.
+highpass 80Hz → khử ồn → compressor → loudnorm −14 LUFS (voice).
+- **Tiếng gốc của clip: luôn giữ nhưng nhỏ** (chủ kênh dặn): chuẩn hoá về khoảng −26 LUFS, kể cả đoạn quay chậm (dùng tiếng gốc tốc độ thường của cùng đoạn). Có voice/nhạc thì tiếng gốc nằm dưới cả hai.
 - Nhạc nền: nhẹ, vui, acoustic/ukulele/piano, thấp hơn voice nhiều (≈ −22 dB so với voice). Chỉ dùng nhạc chủ kênh gửi hoặc có giấy phép rõ ràng. Chưa có thì để trống.
 - Âm thanh gốc của bé (tiếng cười, nói ngọng) có thể giữ nhỏ dưới voice nếu dễ thương.
 - Hiệu ứng trong `assets/sounds/Sounds/`: pop khi sticker/thẻ xuất hiện, soft-slide khi chuyển ý, gentle-success khi kết. Tối đa 3–4 hiệu ứng / video.
@@ -59,6 +60,18 @@ highpass 80Hz → khử ồn → compressor → loudnorm −14 LUFS.
 ## Asset có sẵn
 `assets/cute/` (Cute & Girly), `assets/workflow/`, `assets/animations/` (motion preset). Mở file Preview/Catalog HTML để xem. Ghi asset đã dùng vào `style/bo-dung/asset-index.md`.
 
-## An toàn & riêng tư của trẻ
+## An toàn & riêng tư của trẻ (chủ kênh dặn 01/12/2026, bắt buộc)
+**Duyệt khung hình trước khi chọn cảnh:** xem contact sheet dày của từng clip định dùng (`fps=2`, 0,5s/khung), không chọn theo 3–4 ảnh thưa.
+- **Không chọn khung lộ vùng kín, bỉm, đáy quần của trẻ**: bé ngồi/trượt dạng chân hướng về máy quay, bé mặc váy/đồ liền ngắn đang leo, trượt, bò hoặc cúi; góc quay từ dưới lên. Bé nhỏ mặc đồ ngắn → chỉ dùng cảnh đứng/đi, hoặc cảnh rất xa.
+- **Không chọn hành động dễ bị thuật toán hiểu là bạo lực/nguy hiểm**: đè, ghì, đẩy, kéo, vật nhau, trẻ nằm bất động hoặc bị người khác cúi đè (kể cả chơi "khám bệnh" nằm giường), vật cầm chĩa như súng (vòi xịt), té ngã, khóc.
+- Không để mặt **trẻ nhà khác** chiếm phần lớn khung; người lạ chỉ ở xa/phía sau.
 - Che/làm mờ: biển số xe, số nhà, tên trường, đồng phục có logo, giấy tờ, màn hình có thông tin cá nhân.
-- Không dùng cảnh bé không mặc đồ, đang tắm lộ người, hoặc đang khóc quá mức.
+- Ghi các clip/đoạn đã loại và lý do vào đầu `edl.txt`.
+
+## Vị trí chữ (chủ kênh dặn 01/12/2026)
+- Chữ đặt ở **vùng giữa khung (y≈350–1550)**, không dồn sát mép trên. Vùng dưới y>1600 để trống cho nút của nền tảng.
+- **Không đè mặt bất kỳ ai**: trước khi viết `graphics.py`, xuất 2 khung/cảnh có lưới y (240px/ô) để dò vị trí mặt, ghi chú vị trí mặt trong comment của từng cảnh, đặt chữ ở vùng trống (tường, sàn, thân áo). Mặt di chuyển trong cảnh → chọn đoạn clip bé đứng yên hoặc quay chậm đoạn đó.
+- Sau khi dựng: xem lại sheet khung hình đúng các mốc có chữ (đầu và cuối mỗi cảnh).
+
+## Tên các bé
+**Zolie** = bé lớn, **Lorah** = bé nhỏ (`studio.json` → `chu_kenh.con`). Chỉ gắn tên khi nhận ra chắc chắn bé nào trong cảnh (vd cảnh mặc áo mưa trùm đầu thì không gắn tên).

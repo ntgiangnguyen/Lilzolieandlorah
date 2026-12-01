@@ -1,14 +1,15 @@
-# n source start dur zoom speed   — demo style kết hợp (không voice). Độ dài ra = dur / speed
-01 IMG_7088.MOV 0.0 3.0 0 1
+# n source start dur zoom speed   — demo v2. Độ dài ra = dur / speed
+# Đã loại: 7088 (bé dạng chân, có trẻ khác), 7090 sau 4s (ngồi dạng chân), 7095/7096 (nằm, chị cúi đè em), 7084 (mặt trẻ khác), 7079/7080 (vòi xịt như súng)
+01 IMG_7074.MOV 0.0 1.5 0 0.5
 02 IMG_7066.MOV 0.3 2.5 0 1
 03 IMG_7068.MOV 0.5 3.0 0 1
 04 IMG_7069.MOV 4.0 0.7333 0 1
 05 IMG_7070.MOV 0.3 0.7333 0 1
 06 IMG_7070.MOV 3.0 0.7333 0 1
 07 IMG_7071.MOV 1.5 0.7333 0 1
-08 IMG_7074.MOV 3.3 2.7 0 1
-09 IMG_7081.MOV 0.8 1.0 0 0.25
-10 IMG_7084.MOV 0.5 2.5 0 1
-11 IMG_7090.MOV 3.4 2.0 0 0.5
-12 IMG_7095.MOV 8.0 2.5 0 1
-13 IMG_7096.MOV 0.2 2.8 0 1
+08 IMG_7074.MOV 3.85 2.1 0 1
+09 IMG_7081.MOV 0.5 1.0 0 0.25
+10 IMG_7092.MOV 1.0 2.0 0 0.5
+11 IMG_7093.MOV 0.0 2.9 0 1
+12 IMG_7094.MOV 1.6 2.4 0 1
+13 IMG_7090.MOV 0.0 3.2 0 1
