@@ -55,7 +55,8 @@ brightness +0.035, contrast 0.96, saturation 0.97, gamma 1.05, ấm nhẹ (đỏ
 ## Âm thanh
 highpass 80Hz → khử ồn → compressor → loudnorm −14 LUFS (voice).
 - **Tiếng gốc của clip: luôn giữ nhưng nhỏ** (chủ kênh dặn): chuẩn hoá về khoảng −26 LUFS, kể cả đoạn quay chậm (dùng tiếng gốc tốc độ thường của cùng đoạn). Có voice/nhạc thì tiếng gốc nằm dưới cả hai.
-- Nhạc nền: nhẹ, vui, acoustic/ukulele/piano, thấp hơn voice nhiều (≈ −22 dB so với voice). Chỉ dùng nhạc chủ kênh gửi hoặc có giấy phép rõ ràng. Chưa có thì để trống.
+- Nhạc nền: nhẹ, vui, acoustic/ukulele/piano. **Tự sáng tác bằng `pipeline/music.py`** (chủ kênh dặn: không dùng nhạc có bản quyền) — tổng hợp ukulele + chuông + bass + shaker, giai điệu sinh theo seed; mỗi video một seed/key riêng, ghi lệnh vào `project.json` → `nhac`. Không dùng mẫu, bài hát hay nhạc trend có sẵn.
+- Mức âm khi chưa có voice: nhạc −18 LUFS, tiếng gốc −26 LUFS, cả bài chuẩn hoá −15 LUFS. Có voice thì nhạc thấp hơn voice ≈ −20 dB.
 - Âm thanh gốc của bé (tiếng cười, nói ngọng) có thể giữ nhỏ dưới voice nếu dễ thương.
 - Hiệu ứng trong `assets/sounds/Sounds/`: pop khi sticker/thẻ xuất hiện, soft-slide khi chuyển ý, gentle-success khi kết. Tối đa 3–4 hiệu ứng / video.
 

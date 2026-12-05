@@ -11,3 +11,4 @@
 | 2026-12-01 | dung-video | Chốt style kết hợp 5 style theo bối cảnh; dựng demo 30s Playpie (chưa voice/nhạc) |
 | 2026-12-01 | dung-video | Demo v2: tên bé, tiếng gốc nhỏ, chữ về giữa không đè mặt, loại cảnh lộ vùng kín / dễ hiểu là bạo lực |
 | 2026-12-05 | dung-video | Video Zolie roller skate v1 (27.8s, tiếng gốc nhỏ, chưa nhạc/voice); loại cảnh ngã và cảnh lộ biển số xe |
+| 2026-12-05 | dung-video | Tự sáng tác nhạc nền (pipeline/music.py), ghép vào roller skate v3 và Playpie v5 |

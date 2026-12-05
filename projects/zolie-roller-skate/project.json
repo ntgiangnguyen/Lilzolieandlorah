@@ -8,5 +8,6 @@
     "IMG_1177.MOV": "1SiLNjS9MJcHszF2DVnW80vILT4Pvx02E"
   },
   "ghi_chu": "Chưa có voice/nhạc: dựng bằng tiếng gốc nhỏ + hiệu ứng.",
-  "cau_chuyen": "Zolie mới tập roller skate được vài ngày nhưng đã đi được như vậy là rất tốt. Thông điệp: practice makes perfect, little by little. Không ghi ngày trên video."
+  "cau_chuyen": "Zolie mới tập roller skate được vài ngày nhưng đã đi được như vậy là rất tốt. Thông điệp: practice makes perfect, little by little. Không ghi ngày trên video.",
+  "nhac": "python3 pipeline/music.py work/music/skate.wav 27.833 --bpm 104 --key C --seed 3 --mood bright"
 }
