@@ -1,0 +1,17 @@
+# n source start dur zoom speed   — Zolie roller skate (quay 04/12/2026, golden hour). Độ dài ra = dur / speed
+# Đã loại: 1175 từ 1.0s (ngã, ngồi dạng chân); 1178 (ngã ở 6.8s + biển số xe đậu); 1176 16.0–17.6 (rung, lộ biển số);
+#          1174 (biển số xe trắng rõ); 1177 9–15 (đuôi xe trắng gần) và 18+ (biển số sedan)
+# Hook (01) và cảnh kết (13) lấy ngoài thứ tự quay.
+01 IMG_1176.MOV 14.0 1.5 0 0.5
+02 IMG_1173.MOV 0.0 3.0 0 1
+03 IMG_1173.MOV 5.5 2.4 0 1
+04 IMG_1176.MOV 2.0 0.7333 0 1
+05 IMG_1176.MOV 6.0 0.7333 0 1
+06 IMG_1176.MOV 9.5 0.7333 0 1
+07 IMG_1176.MOV 12.0 0.7333 0 1
+08 IMG_1176.MOV 18.0 1.2 0 1
+09 IMG_1177.MOV 0.8 1.7 0 1
+10 IMG_1177.MOV 2.5 1.5 0 0.5
+11 IMG_1177.MOV 4.0 3.0 0 1
+12 IMG_1177.MOV 7.0 1.4 0 0.5
+13 IMG_1176.MOV 19.4 2.4 0 0.5

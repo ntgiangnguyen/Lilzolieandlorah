@@ -67,6 +67,8 @@ highpass 80Hz → khử ồn → compressor → loudnorm −14 LUFS (voice).
 - **Không chọn hành động dễ bị thuật toán hiểu là bạo lực/nguy hiểm**: đè, ghì, đẩy, kéo, vật nhau, trẻ nằm bất động hoặc bị người khác cúi đè (kể cả chơi "khám bệnh" nằm giường), vật cầm chĩa như súng (vòi xịt), té ngã, khóc.
 - Không để mặt **trẻ nhà khác** chiếm phần lớn khung; người lạ chỉ ở xa/phía sau.
 - Che/làm mờ: biển số xe, số nhà, tên trường, đồng phục có logo, giấy tờ, màn hình có thông tin cá nhân.
+- **Quay ngoài đường gần nhà**: kiểm tra từng cảnh ở độ phân giải đầy đủ xem có **biển số xe** (xe đậu quay đuôi về máy), số nhà, biển tên đường đọc được không. Ưu tiên bỏ đoạn đó (biển số di chuyển theo máy quay nên làm mờ khó chính xác).
+- Té ngã: không dùng (dù không nguy hiểm) — dễ bị hiểu là trẻ bị thương.
 - Ghi các clip/đoạn đã loại và lý do vào đầu `edl.txt`.
 
 ## Vị trí chữ (chủ kênh dặn 01/12/2026)
