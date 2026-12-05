@@ -36,13 +36,13 @@ E.append(el(17.3, 20.23, 0, 370, '<div class="pop">TA-DA!</div>', w=1080))
 E.append(el(18.0, 20.23, 120, 760, heart(80, PASTEL["bo"]), rot=-10))
 E.append(el(18.2, 20.23, 880, 780, heart(70, PASTEL["hong"]), rot=12))
 # 20.23–23.03 · S1 lời mẹ, quay chậm — mũ/mặt y≈450–740, thân bé x≈530–1080 → thẻ bên trái
-E.append(el(20.4, 23.03, 40, 930, paper('<div class="hand big">proud of you,</div><div class="hand big">Zolie</div>'), rot=-4, w=440))
+E.append(el(20.4, 23.03, 40, 930, paper('<div class="hand big">so proud</div><div class="hand big">of you</div>'), rot=-4, w=440))
 E.append(el(21.0, 23.03, 340, 1180, heart(70, PASTEL["hong"]), rot=10))
 # 23.03–27.83 · S1 kết, quay chậm — bé nhỏ xa, mặt y≈665–870, chân y≈1170 → câu hỏi phía trên, tên phía dưới
 T = 27.83
 E.append(el(23.4, T, 120, 360, paper('<div class="hand big">does your little one skate yet?</div>'), rot=-2, w=840))
 E.append(el(24.2, T, 110, 1230, '<div class="script">golden hour with</div>', rot=-4))
-E.append(el(24.7, T, 0, 1310, '<div class="title" style="font-size:150px">Zolie</div>', w=1080))
+E.append(el(24.7, T, 0, 1310, '<div class="title" style="font-size:150px">my girl</div>', w=1080))
 E.append(el(25.3, T, 800, 1250, heart(100, PASTEL["hong"]), rot=12))
 E.append(el(25.6, T, 170, 1420, heart(64, PASTEL["bacha"]), rot=-14))
 

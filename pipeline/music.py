@@ -2,7 +2,8 @@
 Nhạc cụ: ukulele (Karplus-Strong), chuông glockenspiel (sine cộng hưởng), bass sine, shaker + kick nhẹ.
 Giai điệu sinh ngẫu nhiên có kiểm soát (theo seed) trên thang ngũ cung trưởng, motif lặp A A' B A.
 
-usage: python3 music.py <out.wav> <duration_s> [--bpm 100] [--key C] [--seed 1] [--mood bright|calm]
+usage: python3 music.py <out.wav> <duration_s> [--bpm 100] [--key C] [--seed 1] [--mood bright|calm] [--bells 1.0]
+  calm: nhịp gảy thưa, giai điệu thưa do ukulele cao chơi, kick/shaker rất nhẹ. --bells: độ to tiếng chuông (0 = tắt).
 Bài kết thúc bằng hợp âm chủ ngân dài, nốt cuối rơi vào khoảng 2s trước khi hết.
 """
 import argparse, math, wave
@@ -97,6 +98,7 @@ def main():
     ap.add_argument("out"); ap.add_argument("duration", type=float)
     ap.add_argument("--bpm", type=float, default=100); ap.add_argument("--key", default="C")
     ap.add_argument("--seed", type=int, default=1); ap.add_argument("--mood", default="bright")
+    ap.add_argument("--bells", type=float, default=1.0)
     a = ap.parse_args()
     rng = np.random.default_rng(a.seed)
     key = NOTE[a.key]
@@ -121,7 +123,10 @@ def main():
     strum = [(0, "D"), (1, "D"), (1.5, "U"), (2.5, "U"), (3, "D"), (3.5, "U")] if a.mood == "bright" else [(0, "D"), (2, "D"), (3, "U")]
 
     # motif giai điệu: nhịp + đường nét (bước trong thang ngũ cung)
+    calm = a.mood == "calm"
     rhythms = [[0, 1, 1.5, 2, 3], [0, 0.5, 1, 2, 2.5, 3], [0, 1, 2, 2.5, 3.5], [0, 1.5, 2, 3]]
+    if calm:
+        rhythms = [[0, 2, 3], [0, 1.5, 2], [0, 2, 2.5], [0, 1, 2]]
     motifA = (rhythms[rng.integers(0, 4)], rng.integers(-2, 3, 8))
     motifB = (rhythms[rng.integers(0, 4)], rng.integers(-2, 3, 8))
     penta = sorted({(key + p) % 12 for p in PENTA})
@@ -136,7 +141,7 @@ def main():
         # ukulele
         for pos, d in strum:
             order = vs if d == "D" else vs[::-1]
-            g = 0.55 if d == "D" else 0.38
+            g = (0.55 if d == "D" else 0.38) * (0.75 if calm else 1)
             for k, m in enumerate(order):
                 add(uke, pluck(hz(m), 1.6, rng, bright=0.45), t0 + pos * beat + k * 0.012, g * 0.5, pan=-0.25)
         # bass
@@ -147,9 +152,9 @@ def main():
         # nhịp
         if b >= 1:
             for k in (0, 2):
-                add(low, kick(), t0 + k * beat, 0.35)
+                add(low, kick(), t0 + k * beat, 0.12 if calm else 0.35)
             for s in range(8):
-                add(bel, shaker(rng), t0 + s * 0.5 * beat, 0.10 if s % 2 else 0.06, pan=0.35)
+                add(bel, shaker(rng), t0 + s * 0.5 * beat, (0.10 if s % 2 else 0.06) * (0.3 if calm else 1), pan=0.35)
         # giai điệu chuông: bắt đầu từ ô nhịp 2, theo cấu trúc A A B A
         if b >= 1:
             phrase = (b - 1) // 2 % 4
@@ -163,14 +168,17 @@ def main():
                 if pos in (0, 2):  # phách mạnh: kéo về nốt hợp âm gần nhất
                     cands = [m for m in range(72, 88) if m % 12 in pcs]
                     cur = min(cands, key=lambda m: abs(m - cur))
-                add(bel, glock(hz(cur), 1.4), t0 + pos * beat, 0.32, pan=0.3)
+                if a.bells > 0:
+                    add(bel, glock(hz(cur), 1.4), t0 + pos * beat, 0.32 * a.bells, pan=0.3)
+                if calm:  # giai điệu chính do ukulele cao chơi, mềm và ấm
+                    add(uke, pluck(hz(cur - 12), 2.2, rng, bright=0.35, decay=0.997), t0 + pos * beat, 0.42, pan=0.2)
 
     # kết: hợp âm chủ ngân + nốt chuông chủ
     pcs = chord_notes(key, 0, key)
     for k, m in enumerate(voice(pcs)):
         add(uke, pluck(hz(m), 3.5, rng, bright=0.4, decay=0.998), end_t + k * 0.03, 0.4, pan=-0.25)
     add(low, bass(hz(48 + key if 48 + key < 55 else 36 + key), 3.0), end_t, 0.5)
-    add(bel, glock(hz(min(mel_range, key=lambda m: abs(m - 79) if m % 12 == key else 99)), 3.0), end_t + 0.05, 0.35, pan=0.3)
+    add(bel, glock(hz(min(mel_range, key=lambda m: abs(m - 79) if m % 12 == key else 99)), 3.0), end_t + 0.05, 0.35 * a.bells, pan=0.3)
 
     buf = lowpass(uke, 3200) + lowpass(bel, 9000) + low
     buf = buf[:, :int(D * SR)]

@@ -28,20 +28,20 @@ E.append(el(13.7, 17.4, 0, 930, '<div class="cinem">slow motion · foam truck wa
 E.append(el(13.9, 17.4, 0, 980, '<div class="cine">the little things</div>', w=1080, cls="fade"))
 # 17.53–21.53 · S2 quay chậm — 2 chị em, đầu y≈1080–1300; tường trống y 500–800
 E.append(el(17.53, 21.53, 0, 0, '<div class="vignette"></div>', cls="fade"))
-E.append(el(17.7, 21.4, 0, 560, '<div class="cinem">Zolie &amp; Lorah</div>', w=1080, cls="fade"))
+E.append(el(17.7, 21.4, 0, 560, '<div class="cinem">sisters</div>', w=1080, cls="fade"))
 E.append(el(17.9, 21.4, 0, 610, '<div class="cine">side by side</div>', w=1080, cls="fade"))
 # 21.53–24.43 · S4 — đầu 2 bé y≈1080–1250
-E.append(el(21.6, 24.43, 0, 440, '<div class="pop sm">Dr. Zolie is in!</div>', w=1080))
+E.append(el(21.6, 24.43, 0, 440, '<div class="pop sm">the doctor is in!</div>', w=1080))
 E.append(el(22.4, 24.43, 470, 620, '<div class="bubble r">next patient!</div>', rot=4))
-# 24.43–26.83 · S4 — Lorah, đầu y≈1180–1250
-E.append(el(24.5, 26.83, 0, 600, '<div class="pop sm">Lorah\'s check-up</div>', w=1080))
-E.append(el(25.1, 26.83, 560, 900, '<div class="bubble">all good!</div>', rot=-4))
+# 24.43–26.83 · S4 — bé nhỏ, đầu y≈965–1250, x≈540–720 → chữ phía trên y≤830
+E.append(el(24.5, 26.83, 0, 500, '<div class="pop sm">check-up time</div>', w=1080))
+E.append(el(25.1, 26.83, 560, 700, '<div class="bubble">all good!</div>', rot=-4))
 E.append(el(25.0, 26.83, 120, 860, heart(80, PASTEL["bo"]), rot=-10))
 # 26.83–31.63 · S1 kết, quay chậm 0.5× — 2 bé nhỏ ở đầu cầu trượt y≈510–800 → mọi chữ đặt dưới y 860. Chữ hiện thong thả, cuối mờ dần.
 T = 31.63
 E.append(el(27.3, T, 120, 880, paper('<div class="hand big">would you take your little ones here?</div>'), rot=-2, w=840))
 E.append(el(28.1, T, 110, 1210, '<div class="script">a little day out with</div>', rot=-4))
-E.append(el(28.6, T, 0, 1290, '<div class="title" style="font-size:140px;line-height:.95">Zolie &amp; Lorah</div>', w=1080))
+E.append(el(28.6, T, 0, 1290, '<div class="title" style="font-size:140px;line-height:.95">my girls</div>', w=1080))
 E.append(el(29.2, T, 860, 1180, heart(100, PASTEL["hong"]), rot=12))
 E.append(el(29.5, T, 90, 1440, heart(64, PASTEL["bacha"]), rot=-14))
 

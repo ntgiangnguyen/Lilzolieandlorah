@@ -4,5 +4,5 @@
   "voice": {},
   "sources": {},
   "ghi_chu": "Bản demo không có voice/nhạc, chỉ để chủ kênh duyệt style.",
-  "nhac": "python3 pipeline/music.py work/music/playpie.wav 31.633 --bpm 98 --key F --seed 7 --mood bright"
+  "nhac": "python3 pipeline/music.py work/music/playpie.wav 31.633 --bpm 84 --key F --seed 7 --mood calm --bells 0.25"
 }

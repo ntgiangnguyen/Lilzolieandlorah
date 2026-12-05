@@ -20,13 +20,13 @@ Một video dùng cả 5 style. **Mỗi cảnh chọn style theo bối cảnh** 
 | Lướt qua nhiều khu / nhiều hoạt động | S5 Cắt nhanh | `.count` "1/12" | 0,5–1s/cảnh theo nhịp nhạc, soft-slide |
 | Bé tự làm, biểu cảm, câu nói đáng yêu | S4 Góc nhìn bé | `.pop.sm`, `.bubble` (`.r` đuôi phải), `.outline` | 2–3s, pop khi bong bóng hiện |
 | Khoảnh khắc đẹp: trượt, bọt, nước, chị em ôm nhau | S2 Điện ảnh | `.cine`, `.cinem`, `.vignette` (class `fade`) | **quay chậm 0,25–0,5×** (source 120fps), màu ấm hơn, ít chữ |
-| Lời mẹ (you & I), cảm xúc, kết video | S1 Nhật ký pastel | `.script`, `.title`, `paper()`, `heart()` | end card "Zolie & Lorah" + câu hỏi kéo bình luận, chime |
+| Lời mẹ (you & I), cảm xúc, kết video | S1 Nhật ký pastel | `.script`, `.title`, `paper()`, `heart()` | end card "a little day out with my girls" + câu hỏi kéo bình luận, chime |
 
 Quy tắc chung:
 - Không đặt 2 style cạnh nhau trong cùng 1 khung hình. Chuyển style theo cảnh, không chuyển giữa cảnh.
 - Tối đa 1 đoạn cắt nhanh (S5) và 1–2 đoạn quay chậm (S2) mỗi video 30s.
 - **Không ghi ngày tháng** trên video (chủ kênh dặn).
-- Chữ trên video bằng tiếng Anh, xưng "you & I". Tên bé chỉ dùng ở hook / end card khi đã biết bé nào là ai.
+- Chữ trên video bằng tiếng Anh, xưng "you & I". Không ghi tên bé trên video.
 - **Đoạn kết chậm lại** (chủ kênh dặn): cảnh cuối quay chậm 0,5×, dài ~4–5s; chữ end card hiện lần lượt cách nhau ~0,5s; 0,9s cuối mờ dần sang kem `#fffaf3`, âm thanh nhỏ dần ~1,4s. Video có thể dài tới ~32s.
 - `edl.txt` có thêm cột 7 `speed` (vd `0.25` = chậm 4 lần; độ dài ra = dur / speed).
 
@@ -55,7 +55,7 @@ brightness +0.035, contrast 0.96, saturation 0.97, gamma 1.05, ấm nhẹ (đỏ
 ## Âm thanh
 highpass 80Hz → khử ồn → compressor → loudnorm −14 LUFS (voice).
 - **Tiếng gốc của clip: luôn giữ nhưng nhỏ** (chủ kênh dặn): chuẩn hoá về khoảng −26 LUFS, kể cả đoạn quay chậm (dùng tiếng gốc tốc độ thường của cùng đoạn). Có voice/nhạc thì tiếng gốc nằm dưới cả hai.
-- Nhạc nền: nhẹ, vui, acoustic/ukulele/piano. **Tự sáng tác bằng `pipeline/music.py`** (chủ kênh dặn: không dùng nhạc có bản quyền) — tổng hợp ukulele + chuông + bass + shaker, giai điệu sinh theo seed; mỗi video một seed/key riêng, ghi lệnh vào `project.json` → `nhac`. Không dùng mẫu, bài hát hay nhạc trend có sẵn.
+- Nhạc nền: nhẹ, vui, acoustic/ukulele/piano. **Tự sáng tác bằng `pipeline/music.py`** (chủ kênh dặn: không dùng nhạc có bản quyền) — tổng hợp ukulele + chuông + bass + shaker, giai điệu sinh theo seed; mỗi video một seed/key riêng, ghi lệnh vào `project.json` → `nhac`. **Mặc định: `--mood calm --bells 0.25`, bpm 84–90** (chủ kênh muốn nhẹ nhàng, bớt tiếng chuông). Không dùng mẫu, bài hát hay nhạc trend có sẵn.
 - Mức âm khi chưa có voice: nhạc −18 LUFS, tiếng gốc −26 LUFS, cả bài chuẩn hoá −15 LUFS. Có voice thì nhạc thấp hơn voice ≈ −20 dB.
 - Âm thanh gốc của bé (tiếng cười, nói ngọng) có thể giữ nhỏ dưới voice nếu dễ thương.
 - Hiệu ứng trong `assets/sounds/Sounds/`: pop khi sticker/thẻ xuất hiện, soft-slide khi chuyển ý, gentle-success khi kết. Tối đa 3–4 hiệu ứng / video.
@@ -79,4 +79,5 @@ highpass 80Hz → khử ồn → compressor → loudnorm −14 LUFS (voice).
 - Sau khi dựng: xem lại sheet khung hình đúng các mốc có chữ (đầu và cuối mỗi cảnh).
 
 ## Tên các bé
-**Zolie** = bé lớn, **Lorah** = bé nhỏ (`studio.json` → `chu_kenh.con`). Chỉ gắn tên khi nhận ra chắc chắn bé nào trong cảnh (vd cảnh mặc áo mưa trùm đầu thì không gắn tên).
+**Zolie** = bé lớn, **Lorah** = bé nhỏ (`studio.json` → `chu_kenh.con`) — chỉ dùng nội bộ (tên thư mục, ghi chú).
+**Không đưa tên các bé lên chữ trên video** (chủ kênh dặn 05/12/2026). Thay bằng "my girl", "my girls", "sisters", "the little one"…

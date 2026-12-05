@@ -12,3 +12,4 @@
 | 2026-12-01 | dung-video | Demo v2: tên bé, tiếng gốc nhỏ, chữ về giữa không đè mặt, loại cảnh lộ vùng kín / dễ hiểu là bạo lực |
 | 2026-12-05 | dung-video | Video Zolie roller skate v1 (27.8s, tiếng gốc nhỏ, chưa nhạc/voice); loại cảnh ngã và cảnh lộ biển số xe |
 | 2026-12-05 | dung-video | Tự sáng tác nhạc nền (pipeline/music.py), ghép vào roller skate v3 và Playpie v5 |
+| 2026-12-05 | dung-video | Nhạc nhẹ hơn, bớt chuông; bỏ tên bé khỏi chữ trên video; roller skate v4, Playpie v6 |
