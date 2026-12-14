@@ -82,7 +82,7 @@ highpass 80Hz → khử ồn → compressor → loudnorm −14 LUFS (voice).
 **Zolie** = bé lớn, **Lorah** = bé nhỏ (`studio.json` → `chu_kenh.con`) — chỉ dùng nội bộ (tên thư mục, ghi chú).
 **Không đưa tên các bé lên chữ trên video** (chủ kênh dặn 05/12/2026). Thay bằng "my girl", "my girls", "sisters", "the little one"…
 
-## Chữ kiểu Tiny Snaps (chủ kênh chọn cho video Christmas on Spadra)
-- Đơn giản như brand Tiny Snaps Studio: serif mảnh Cormorant Garamond — dòng chính IN HOA giãn chữ màu kem #f4f1ea (`.ts`), dòng phụ chữ nghiêng vàng gold #e6d3a0 (`.tsi`). Không khung giấy, bong bóng, tim, sticker, đếm số.
-- Hiện/ẩn nhẹ (`cls="soft"`: mờ dần 0.6s, trượt lên 14px), canh giữa, bóng tối mềm để đọc được trên nền đèn.
-- Đi kèm nhịp chậm: mọi cảnh 0.25–0.5×, không đoạn cắt nhanh, SFX tối thiểu (1 chime ở cảnh kết).
+## Chữ minimal (chủ kênh chọn cho video Christmas on Spadra)
+- Ít chữ nhất có thể: chỉ ~3 lúc có chữ trong cả video (hook, tên địa điểm, địa chỉ/câu kết), mỗi lúc 1 dòng ngắn.
+- Serif mảnh Cormorant Garamond màu kem (`.ts` in hoa / `.tsi` nghiêng), canh giữa, bóng tối mềm. Không khung giấy, bong bóng, tim, sticker, đếm số.
+- Hiện/ẩn nhẹ (`cls="soft"`). Nhịp chậm: mọi cảnh 0.25–0.5×, không đoạn cắt nhanh, SFX tối thiểu.
