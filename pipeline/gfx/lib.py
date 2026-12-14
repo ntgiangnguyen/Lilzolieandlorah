@@ -87,7 +87,8 @@ def build(E, caps, out_html):
                     for n, fam, w, st in [("Fraunces", "fraunces", 800, "normal"), ("Fraunces", "fraunces", 700, "normal"),
                                           ("Fraunces", "fraunces", 600, "italic"), ("Dancing", "dancing-script", 600, "normal"),
                                           ("Hand", "patrick-hand", 400, "normal"), ("Mono", "ibm-plex-mono", 500, "normal"),
-                                          ("Baloo", "baloo-2", 800, "normal"), ("Baloo", "baloo-2", 700, "normal")]
+                                          ("Baloo", "baloo-2", 800, "normal"), ("Baloo", "baloo-2", 700, "normal"),
+                                          ("Cormorant", "cormorant-garamond", 500, "normal"), ("Cormorant", "cormorant-garamond", 500, "italic")]
                     for sub in ("vietnamese", "latin"))
     css = fonts + """
     html,body{margin:0;width:1080px;height:1920px;background:transparent;overflow:hidden}
@@ -168,6 +169,13 @@ def build(E, caps, out_html):
     .flash{width:1080px;height:1920px;background:#fffaf3}
         #cap{position:absolute;left:70px;top:1240px;font-family:Fraunces;font-style:italic;font-weight:600;font-size:58px;color:#fffaf3;
       text-shadow:0 2px 3px rgba(90,70,54,.55),0 0 16px rgba(90,70,54,.35);white-space:nowrap}
+    /* Kiểu Tiny Snaps Studio: serif mảnh, chữ in hoa giãn + chữ nghiêng vàng gold, không khung/sticker */
+    .ts{font-family:Cormorant;font-weight:500;font-size:96px;line-height:1.02;letter-spacing:6px;text-transform:uppercase;
+      color:#f4f1ea;text-align:center;text-shadow:0 2px 4px rgba(49,43,34,.8),0 0 22px rgba(49,43,34,.7),0 0 44px rgba(49,43,34,.45)}
+    .ts.sm{font-size:58px;letter-spacing:5px}
+    .tsi{font-family:Cormorant;font-style:italic;font-weight:500;font-size:80px;line-height:1.1;color:#e6d3a0;text-align:center;
+      text-shadow:0 2px 4px rgba(49,43,34,.85),0 0 18px rgba(49,43,34,.75),0 0 40px rgba(49,43,34,.5)}
+    .tsi.sm{font-size:62px}
     """
 
     js = """
@@ -181,6 +189,7 @@ def build(E, caps, out_html):
         const t0=+e.dataset.t0,t1=+e.dataset.t1;
         if(t<t0-0.01||t>t1+0.01){e.style.opacity=0;continue}
         if(e.classList.contains('static')){e.style.opacity=1;e.style.transform='none';continue}
+        if(e.classList.contains('soft')){const k=Math.min(cl((t-t0)/0.6),cl((t1-t)/0.5));e.style.opacity=k;e.style.transform=`translateY(${(1-ease(cl((t-t0)/0.8)))*14}px)`;continue}
         if(e.classList.contains('fade')){e.style.opacity=Math.min(cl((t-t0)/0.25),cl((t1-t)/0.25));e.style.transform='none';continue}
         const a=cl((t-t0)/0.32), b=cl((t1-t)/0.22);
         const sc=(a<1?0.82+0.18*back(a):1)*(b<1?0.94+0.06*b:1);

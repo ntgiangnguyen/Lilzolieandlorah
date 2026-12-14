@@ -14,3 +14,4 @@
 | 2026-12-05 | dung-video | Tự sáng tác nhạc nền (pipeline/music.py), ghép vào roller skate v3 và Playpie v5 |
 | 2026-12-05 | dung-video | Nhạc nhẹ hơn, bớt chuông; bỏ tên bé khỏi chữ trên video; roller skate v4, Playpie v6 |
 - 2026-12-14 · dung-video · Christmas on Spadra v1 (27.6s, nhạc tự làm, chữ EN không tên/ngày) + caption
+- 2026-12-14 · dung-video · Christmas on Spadra v2: quay chậm hơn (0.25–0.5×), chữ kiểu Tiny Snaps, 28.8s
