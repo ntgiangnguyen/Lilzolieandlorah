@@ -1,0 +1,10 @@
+{
+  "title": "Christmas Town — Bainbridge, Ladera Ranch",
+  "drive_folder": "",
+  "voice": {},
+  "sources": {"IMG_1594.mp4": "chat upload", "IMG_1595.mp4": "chat upload", "IMG_1596.mp4": "chat upload", "IMG_1601.mp4": "chat upload", "IMG_1602.mp4": "chat upload", "IMG_1605.mp4": "chat upload"},
+  "dia_chi": "15 Bainbridge Ave, Ladera Ranch, CA 92694",
+  "nguon_kiem_tra": "Biển trong clip: 'Welcome to Christmas Town', 'Tune Your Radio to 107.7'. laderalife.com 2023 Holiday Decorating Contest: 1st Place Best Yard Display — 15 Bainbridge Avenue. Mẹo tối ngày thường vắng hơn: blog BĐS OC (theswanteamoc.com).",
+  "chua_kiem_tra": "Giờ mở cửa, ngày kết thúc, hot chocolate (chỉ 1 review) — không ghi.",
+  "nhac": "python3 pipeline/music.py work/music/bainbridge.wav 27.9 --bpm 86 --key D --seed 21 --mood calm --bells 0.3"
+}

@@ -1,0 +1,11 @@
+# n source start dur zoom speed   — Christmas Town, 15 Bainbridge Ave, Ladera Ranch. Độ dài ra = dur / speed. Mọi cảnh quay chậm.
+# Đã loại: 1595 từ 6.3s (đầu người lạ ở dưới khung); 1602 từ 2.5s (người lạ đi bộ, xe hơi + biển số);
+#          1594 12s+ (biển chữ nhỏ, rung). 1601: bé quay lại nhìn máy — mặc kín, không che chữ lên mặt.
+01 IMG_1594.mp4 4.0 1.0 0 0.4
+02 IMG_1594.mp4 8.5 1.5 0 0.5
+03 IMG_1595.mp4 0.0 1.6 0 0.4
+04 IMG_1596.mp4 0.5 1.6 0 0.4
+05 IMG_1605.mp4 0.0 1.2 0 0.4
+06 IMG_1602.mp4 0.0 1.2 0 0.5
+07 IMG_1601.mp4 0.0 2.0 0 0.4
+08 IMG_1596.mp4 12.0 2.0 0 0.5

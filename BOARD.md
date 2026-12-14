@@ -16,3 +16,4 @@
 - 2026-12-14 · dung-video · Christmas on Spadra v1 (27.6s, nhạc tự làm, chữ EN không tên/ngày) + caption
 - 2026-12-14 · dung-video · Christmas on Spadra v2: quay chậm hơn (0.25–0.5×), chữ kiểu Tiny Snaps, 28.8s
 - 2026-12-14 · dung-video · Christmas on Spadra v3: chữ minimal (3 dòng), bỏ nhắc Tiny Snaps
+- 2026-12-14 · dung-video · Christmas Town (15 Bainbridge, Ladera Ranch) v1: 27.9s quay chậm, chữ minimal + caption
