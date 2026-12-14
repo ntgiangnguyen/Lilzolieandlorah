@@ -1,0 +1,11 @@
+{
+  "title": "Christmas on Spadra",
+  "drive_folder": "",
+  "voice": {},
+  "sources": {"IMG_1580.mp4": "chat upload", "IMG_1581.mp4": "chat upload", "IMG_1582.mp4": "chat upload", "IMG_1585.mp4": "chat upload"},
+  "dia_chi": "25022 Spadra Ln, Mission Viejo, CA 92691",
+  "tham_khao": "https://www.instagram.com/reel/Dg6Abn7pmhU/ (chỉ lấy ý, viết lại lời)",
+  "nguon_kiem_tra": "christmasonspadra.com: 'over 500,000 dazzling lights'; 'It all started with a bet... Mission Viejo Holiday Lighting Contest'; địa chỉ. Biển 'TUNE TO FM 88.3' quay được trong IMG_1581.",
+  "chua_kiem_tra": "Ngày kết thúc, giờ mở cửa, miễn phí hay không — không ghi trên video.",
+  "nhac": "python3 pipeline/music.py work/music/xmas.wav 27.633 --bpm 86 --key G --seed 11 --mood calm --bells 0.3"
+}

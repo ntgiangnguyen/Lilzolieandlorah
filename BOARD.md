@@ -13,3 +13,4 @@
 | 2026-12-05 | dung-video | Video Zolie roller skate v1 (27.8s, tiếng gốc nhỏ, chưa nhạc/voice); loại cảnh ngã và cảnh lộ biển số xe |
 | 2026-12-05 | dung-video | Tự sáng tác nhạc nền (pipeline/music.py), ghép vào roller skate v3 và Playpie v5 |
 | 2026-12-05 | dung-video | Nhạc nhẹ hơn, bớt chuông; bỏ tên bé khỏi chữ trên video; roller skate v4, Playpie v6 |
+- 2026-12-14 · dung-video · Christmas on Spadra v1 (27.6s, nhạc tự làm, chữ EN không tên/ngày) + caption

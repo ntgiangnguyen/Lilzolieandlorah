@@ -1,0 +1,15 @@
+# n source start dur zoom speed   — Christmas on Spadra (nhà đèn Noel, 25022 Spadra Ln, Mission Viejo). Độ dài ra = dur / speed
+# Đã loại: 1580 từ 0.7s (người lạ chụp ảnh, quay lưng gần ống kính); 1581 ~22.8+ (người lạ trong khung);
+#          1585 2.5–3.5 (mặt bé quay lại gần ống kính, nghiêng/mờ); 1583 (0.64s, tối, có xe hơi);
+#          1582 ~9.7 (vùng bị làm mờ trên khung). Không có biển số / số nhà rõ trong các đoạn dùng.
+01 IMG_1580.mp4 0.0 0.6 0 0.25
+02 IMG_1581.mp4 0.0 3.0 0 1
+03 IMG_1581.mp4 9.8 0.7333 0 1
+04 IMG_1582.mp4 6.0 0.7333 0 1
+05 IMG_1582.mp4 9.0 0.7333 0 1
+06 IMG_1581.mp4 21.5 0.7333 0 1
+07 IMG_1581.mp4 13.0 2.0 0 0.5
+08 IMG_1581.mp4 19.0 2.5 0 1
+09 IMG_1585.mp4 0.0 2.4 0 0.5
+10 IMG_1585.mp4 4.0 2.8 0 1
+11 IMG_1582.mp4 0.0 2.6 0 0.5
