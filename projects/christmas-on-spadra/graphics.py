@@ -8,16 +8,20 @@ sys.path.insert(0, os.path.join(HERE, "..", "..", "pipeline", "gfx"))
 from lib import *
 
 E = []
-def ts(t0, t1, y, text, cls="ts"):
-    E.append(el(t0, t1, 0, y, f'<div class="{cls}">{text}</div>', w=1080, cls="soft"))
+# Chữ kiểu TikTok của kênh (trắng trên nền đỏ), rõ ràng, chỉ thông tin.
+def t(t0, t1, y, text, sm=False, cls="soft"):
+    E.append(el(t0, t1, 0, y, tk(text, sm), w=1080, cls=cls))
 
-# Chữ minimal: chỉ 3 lúc có chữ, 1–2 dòng nhỏ, canh giữa, không sticker.
-# 0–2.4 HOOK — toàn cảnh nhà, không người
-E.append(el(-1, 2.4, 0, 900, '<div class="ts sm">500,000 lights</div>', w=1080, cls="static"))
-# 2.4–5.4 nhà Santa, thảm đỏ, không người
-ts(2.6, 5.4, 1250, "Christmas on Spadra", "tsi")
-# 24.3–28.8 kết — cửa trước y≈780–1260, lối đi phía dưới, không người
+# 0–5.4 toàn cảnh + nhà Santa, không người → tên + địa chỉ ở trên y≈350–670
+t(-1, 5.4, 350, "📍 Christmas on Spadra<br>25022 Spadra Ln,<br>Mission Viejo, CA", cls="static")
+# 7.9–10.9 bông tuyết, Santa — không người
+t(8.1, 10.9, 1250, "✨ 500,000+ lights", sm=True)
+# 14.4–16.8 biển TUNE TO FM 88.3 ở dưới y≈1450+ → chữ y≈600
+t(14.6, 16.8, 600, "📻 Tune in to 88.3 FM", sm=True)
+# 16.8–21.3 bé quay lưng — không chữ
+# 24.3–28.8 kết — cửa trước y≈780–1260, không người
 T = 28.8
-ts(24.6, T, 1350, "25022 Spadra Ln · Mission Viejo", "tsi sm")
+t(24.5, T, 1330, "📍 25022 Spadra Ln,<br>Mission Viejo, CA 92691", sm=True)
+t(25.1, T, 420, "Save this for<br>a family night! 🎄", sm=True)
 
 build(E, [], os.path.join(sys.argv[1], "overlay.html"))

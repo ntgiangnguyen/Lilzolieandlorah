@@ -82,7 +82,9 @@ highpass 80Hz → khử ồn → compressor → loudnorm −14 LUFS (voice).
 **Zolie** = bé lớn, **Lorah** = bé nhỏ (`studio.json` → `chu_kenh.con`) — chỉ dùng nội bộ (tên thư mục, ghi chú).
 **Không đưa tên các bé lên chữ trên video** (chủ kênh dặn 05/12/2026). Thay bằng "my girl", "my girls", "sisters", "the little one"…
 
-## Chữ minimal (chủ kênh chọn cho video Christmas on Spadra)
-- Ít chữ nhất có thể: chỉ ~3 lúc có chữ trong cả video (hook, tên địa điểm, địa chỉ/câu kết), mỗi lúc 1 dòng ngắn.
-- Serif mảnh Cormorant Garamond màu kem (`.ts` in hoa / `.tsi` nghiêng), canh giữa, bóng tối mềm. Không khung giấy, bong bóng, tim, sticker, đếm số.
-- Hiện/ẩn nhẹ (`cls="soft"`). Nhịp chậm: mọi cảnh 0.25–0.5×, không đoạn cắt nhanh, SFX tối thiểu.
+## Chữ kiểu TikTok của kênh (video địa điểm: nhà đèn Noel, công viên…) — chủ kênh chọn
+- Giống bài Sigler Park Splash Pad của kênh: chữ trắng đậm (Montserrat 700) trên nền đỏ #e8413e bo góc, mỗi dòng một khối — `tk(text, sm)` trong lib.py.
+- Mở đầu: "📍 Tên địa điểm / số nhà + đường, / thành phố, bang" ở trên (y≈350), hiện ngay từ khung đầu.
+- Giữa video: 2–3 dòng thông tin ngắn (📻 đài FM, 🏆 giải, mẹo đi giờ nào). Không câu kể chuyện ("it all began…"), không câu cảm xúc.
+- Kết: địa chỉ đầy đủ có zip + "Save this for a family night!". Cảnh có bé: không chữ.
+- Nhịp chậm: mọi cảnh 0.25–0.5×, không cắt nhanh, không SFX.

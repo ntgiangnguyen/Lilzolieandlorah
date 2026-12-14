@@ -88,7 +88,8 @@ def build(E, caps, out_html):
                                           ("Fraunces", "fraunces", 600, "italic"), ("Dancing", "dancing-script", 600, "normal"),
                                           ("Hand", "patrick-hand", 400, "normal"), ("Mono", "ibm-plex-mono", 500, "normal"),
                                           ("Baloo", "baloo-2", 800, "normal"), ("Baloo", "baloo-2", 700, "normal"),
-                                          ("Cormorant", "cormorant-garamond", 500, "normal"), ("Cormorant", "cormorant-garamond", 500, "italic")]
+                                          ("Cormorant", "cormorant-garamond", 500, "normal"), ("Cormorant", "cormorant-garamond", 500, "italic"),
+                                          ("Montserrat", "montserrat", 700, "normal")]
                     for sub in ("vietnamese", "latin"))
     css = fonts + """
     html,body{margin:0;width:1080px;height:1920px;background:transparent;overflow:hidden}
@@ -176,6 +177,10 @@ def build(E, caps, out_html):
     .tsi{font-family:Cormorant;font-style:italic;font-weight:500;font-size:80px;line-height:1.1;color:#e6d3a0;text-align:center;
       text-shadow:0 2px 4px rgba(49,43,34,.85),0 0 18px rgba(49,43,34,.75),0 0 40px rgba(49,43,34,.5)}
     .tsi.sm{font-size:62px}
+    /* Kiểu chữ TikTok của kênh: chữ trắng đậm trên nền đỏ bo góc, mỗi dòng một khối */
+    .tk{font-family:Montserrat,'Noto Color Emoji';font-weight:700;font-size:80px;line-height:1.32;text-align:center;letter-spacing:-.5px}
+    .tk span{background:#e8413e;color:#fff;padding:2px 26px 8px;border-radius:20px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+    .tk.sm{font-size:60px}
     """
 
     js = """
@@ -215,3 +220,8 @@ def build(E, caps, out_html):
 <body>{''.join(E)}<div id="cap"></div><script>{js}</script></body></html>"""
     open(out_html, "w").write(html)
     print(len(E), "elements,", len(caps), "captions ->", out_html)
+
+
+def tk(text, sm=False):
+    """Chữ kiểu TikTok của kênh (trắng trên nền đỏ bo góc). Xuống dòng bằng <br>."""
+    return f'<div class="tk{" sm" if sm else ""}"><span>{text}</span></div>'
