@@ -88,3 +88,8 @@ highpass 80Hz → khử ồn → compressor → loudnorm −14 LUFS (voice).
 - Giữa video: 2–3 dòng thông tin ngắn (📻 đài FM, 🏆 giải, mẹo đi giờ nào). Không câu kể chuyện ("it all began…"), không câu cảm xúc.
 - Kết: địa chỉ đầy đủ có zip + "Save this for a family night!". Cảnh có bé: không chữ.
 - Nhịp chậm: mọi cảnh 0.25–0.5×, không cắt nhanh, không SFX.
+
+## Độ nét
+- Nguồn tốt nhất: file gốc 4K (.MOV) up lên Drive. File gửi qua chat bị nén còn 720p ~2.5 Mbps → video ra sẽ mờ dù xử lý thế nào.
+- `render_segment.sh` tự phóng to lanczos + khử nhiễu nhẹ + làm nét khi nguồn < 1080p.
+- Xuất final: `-crf 17 -maxrate 14M -tune film`, không giảm contrast (eq contrast ≥ 1.0).
