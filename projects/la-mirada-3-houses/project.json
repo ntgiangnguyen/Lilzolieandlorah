@@ -1,0 +1,9 @@
+{
+  "title": "3 Christmas houses in La Mirada",
+  "drive_folder": "",
+  "voice": {},
+  "sources": {"Santa's Village": ["IMG_1795.mp4", "IMG_1796.mp4"], "Minion House": ["IMG_1799.mp4", "IMG_1800.mp4"], "Griswold": ["IMG_1802.mp4", "IMG_1803.mp4", "IMG_1804.mp4", "IMG_1805.mp4", "IMG_1806.mp4", "IMG_1807.mp4"]},
+  "nguon_kiem_tra": "Địa chỉ 3 nhà: bài hướng dẫn chủ kênh gửi (viết lại lời). Cổng 'Santa's Village' trong clip. Griswold ở Golva Dr: CBS LA, ABC7, Fox LA. Giờ 5–10 PM: biển trong clip IMG_1802 + bài hướng dẫn.",
+  "chua_kiem_tra": "Ngày mở/đóng: biển trong clip ghi Dec 5–28, bài hướng dẫn ghi Dec 4–27 → không ghi ngày. Santa's Village và Minion House: chưa tìm được nguồn báo chí, dùng địa chỉ từ bài hướng dẫn.",
+  "nhac": "python3 pipeline/music.py work/music/lamirada.wav 28.4 --bpm 88 --key F --seed 33 --mood calm --bells 0.3"
+}
