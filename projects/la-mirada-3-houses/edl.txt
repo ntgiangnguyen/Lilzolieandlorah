@@ -3,13 +3,14 @@
 # Đã loại: 1805 từ 2s + 1806 (đông khách tham quan, mặt người lạ); 1804 0–3s (tượng treo máng xối, dễ hiểu là sắp ngã);
 #          1802 (biển ghi ngày Dec 5–28, lệch với thông tin bài hướng dẫn Dec 4–27 → không đưa ngày); 1799 15.5–17 (bóng người).
 # Nhân vật ở nhà Griswold là tượng/ma-nơ-canh.
-01 IMG_1800.mp4 0.0 1.2 0 0.4
-02 IMG_1795.mp4 4.0 1.2 0 0.4
-03 IMG_1796.mp4 9.0 1.0 0 0.4
-04 IMG_1796.mp4 21.5 1.0 0 0.4
-05 IMG_1799.mp4 0.0 1.2 0 0.4
-06 IMG_1799.mp4 20.0 1.0 0 0.4
-07 IMG_1800.mp4 7.5 1.0 0 0.4
-08 IMG_1807.mp4 0.5 1.6 0 0.5
-09 IMG_1803.mp4 4.5 1.2 0 0.4
-10 IMG_1807.mp4 9.5 1.6 0 0.5
+# Nguồn: file gốc 4K trên Drive (thư mục 1OFCBEjSaT8w3RHi_LHuDWUWNz8m6DSKP).
+01 IMG_1800.MOV 0.0 1.2 0 0.4
+02 IMG_1795.MOV 4.0 1.2 0 0.4
+03 IMG_1796.MOV 9.0 1.0 0 0.4
+04 IMG_1796.MOV 21.5 1.0 0 0.4
+05 IMG_1799.MOV 0.0 1.2 0 0.4
+06 IMG_1799.MOV 20.0 1.0 0 0.4
+07 IMG_1800.MOV 7.5 1.0 0 0.4
+08 IMG_1807.MOV 0.5 1.6 0 0.5
+09 IMG_1803.MOV 4.5 1.2 0 0.4
+10 IMG_1807.MOV 9.5 1.6 0 0.5

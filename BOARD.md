@@ -20,3 +20,4 @@
 - 2026-12-14 · dung-video · Chữ kiểu TikTok kênh (trắng/nền đỏ): Bainbridge v2, Spadra v4
 - 2026-12-20 · dung-video · 3 nhà Noel La Mirada v1 (28.4s, chữ kiểu TikTok kênh) + caption
 - 2026-12-20 · dung-video · La Mirada v2: tăng độ nét (lanczos + unsharp, bitrate cao hơn); ghi chú nguồn 720p qua chat
+- 2026-12-20 · dung-video · La Mirada v3: dựng lại từ file gốc 4K trên Drive (nét hơn)
