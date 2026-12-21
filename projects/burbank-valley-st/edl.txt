@@ -1,0 +1,12 @@
+# n source start dur zoom speed   — Nhà Noel 1505 N Valley St, Burbank (chủ đề Disney). Độ dài ra = dur / speed. Mọi cảnh quay chậm.
+# Nguồn: file gốc 4K trên Drive (thư mục 1OFCBEjSaT8w3RHi_LHuDWUWNz8m6DSKP).
+# Đã loại: 2066 (đám đông khách); 2065 từ 3s (người lạ đi vào, Mickey ôm một bé lạ); 2100 0–4 (khách ở cửa).
+01 IMG_2100.MOV 12.0 1.2 0 0.4
+02 IMG_2061.MOV 0.0 1.2 0 0.4
+03 IMG_2063.MOV 0.0 1.4 0 0.4
+04 IMG_2062.MOV 6.0 1.2 0 0.4
+05 IMG_2063.MOV 9.5 1.2 0 0.4
+06 IMG_2065.MOV 0.0 1.2 0 0.4
+07 IMG_2100.MOV 5.0 1.6 0 0.5
+08 IMG_2061.MOV 5.0 1.4 0 0.4
+09 IMG_2100.MOV 14.5 1.6 0 0.5

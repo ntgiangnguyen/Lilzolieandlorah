@@ -1,0 +1,10 @@
+{
+  "title": "Disney Christmas house — 1505 N Valley St, Burbank",
+  "drive_folder": "1OFCBEjSaT8w3RHi_LHuDWUWNz8m6DSKP",
+  "voice": {},
+  "sources": {"IMG_2061.MOV": "1r3Quxoe7iWcE6UPh2M6zgXvemiv8gF73", "IMG_2062.MOV": "1vhsIpzj6EMtpZE8evCJvG6C9FhTiEvbU", "IMG_2063.MOV": "1lW_gASGXk-AdOigwPmvvhyv_2omAB22L", "IMG_2065.MOV": "1U-c8dCv1Jjm1GRJmX5A5Wi_KxzZJp1s2", "IMG_2100.MOV": "1Q4YbcOnrxrUox2TAjGAexXmNONgtg-K9"},
+  "dia_chi": "1505 N Valley St, Burbank, CA 91505",
+  "nguon_kiem_tra": "Chủ đề Disney: Spectrum News (2020), Narcity. Chụp hình Santa & Mickey, donation $10: chủ kênh đi tận nơi.",
+  "chua_kiem_tra": "Giờ mở cửa (1 listing ghi 6:30–11:30 PM, không rõ năm) — không ghi.",
+  "nhac": "python3 pipeline/music.py work/music/burbank.wav 28.4 --bpm 88 --key A --seed 41 --mood calm --bells 0.3"
+}
