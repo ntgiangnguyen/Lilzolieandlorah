@@ -23,3 +23,4 @@
 - 2026-12-20 · dung-video · La Mirada v3: dựng lại từ file gốc 4K trên Drive (nét hơn)
 - 2026-12-21 · dung-video · Nhà Disney Burbank v1 (28.4s, 4K, chữ kiểu TikTok kênh) + caption
 - 2026-12-21 · dung-video · Burbank v2: hook 'The BEST Christmas house in Burbank?!'
+- 2026-12-21 · dung-video · Buena Vista Haunt Burbank v1 (29.3s, 4K) + caption

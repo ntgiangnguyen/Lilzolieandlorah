@@ -1,0 +1,10 @@
+# n source start dur zoom speed   — Buena Vista Haunt (Christmas), 2038 N Buena Vista St, Burbank. Độ dài ra = dur / speed.
+# Nguồn: file gốc 4K trên Drive (thư mục 1OFCBEjSaT8w3RHi_LHuDWUWNz8m6DSKP).
+# Đã loại: 2112 10–13.5 (lối đi tối, có người lạ đi ngang). 2114: bé (con chủ kênh) gặp Grinch — mặc kín, chữ không che mặt.
+01 IMG_2114.MOV 5.6 1.2 0 0.4
+02 IMG_2112.MOV 0.0 1.4 0 0.4
+03 IMG_2112.MOV 5.0 1.4 0 0.4
+04 IMG_2112.MOV 14.0 1.4 0 0.4
+05 IMG_2113.MOV 0.0 1.4 0 0.4
+06 IMG_2114.MOV 0.0 3.0 0 0.5
+07 IMG_2114.MOV 3.0 3.8 0 0.6

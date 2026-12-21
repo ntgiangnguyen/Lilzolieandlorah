@@ -1,0 +1,10 @@
+{
+  "title": "Buena Vista Haunt Christmas — 2038 N Buena Vista St, Burbank",
+  "drive_folder": "1OFCBEjSaT8w3RHi_LHuDWUWNz8m6DSKP",
+  "voice": {},
+  "sources": {"IMG_2112.MOV": "1WVxRgZeH8fdK4vrSUal4nMl-XpP3LKcV", "IMG_2113.MOV": "1dbH8-MDsSCqcpECCS_2Ym45ZUhiheAow", "IMG_2114.MOV": "1YgpXwh-SVNl4cvzMNYKligybvYNPafrF"},
+  "dia_chi": "2038 N Buena Vista St, Burbank, CA",
+  "nguon_kiem_tra": "hauntedattractionnetwork.com/buena-vista-haunt-christmas (cập nhật 13/12/2026): miễn phí, mỗi tối 7–10 PM, chụp hình với Grinch hoặc Jack Skellington, lịch nhân vật trên Instagram.",
+  "chua_kiem_tra": "Mã zip (không chắc 91504 hay 91505) — không ghi.",
+  "nhac": "python3 pipeline/music.py work/music/buenavista.wav 29.333 --bpm 86 --key C --seed 52 --mood calm --bells 0.3"
+}
