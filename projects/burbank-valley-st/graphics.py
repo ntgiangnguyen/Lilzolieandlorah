@@ -12,7 +12,7 @@ def t(t0, t1, y, text, sm=False, cls="soft"):
     E.append(el(t0, t1, 0, y, tk(text, sm), w=1080, cls=cls))
 
 # 0–3 HOOK — Santa (trái, y≈850–1150) + Mickey ở cửa (y≈780–1250) → chữ trên y≈350
-E.append(el(-1, 3.0, 0, 350, '<div class="tk" style="font-size:68px"><span>Meet Santa &amp; Mickey<br>at this Burbank house 🎄</span></div>', w=1080, cls="static"))
+E.append(el(-1, 3.0, 0, 350, '<div class="tk" style="font-size:68px"><span>The BEST Christmas house<br>in Burbank?! 🎄</span></div><div class="tk sm" style="margin-top:14px"><span>Meet Santa &amp; Mickey here!</span></div>', w=1080, cls="static"))
 # 3–6 nhà sọc màu ở trên, cây cỏ dưới → địa chỉ y≈1350
 t(3.1, 6.0, 1350, "📍 1505 N Valley St,<br>Burbank, CA 91505", sm=True)
 # 6–9.5 Mermaid Cove — biển "Happy Holidays" trên, tượng giữa → chữ y≈1250
