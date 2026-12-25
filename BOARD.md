@@ -25,3 +25,4 @@
 - 2026-12-21 · dung-video · Burbank v2: hook 'The BEST Christmas house in Burbank?!'
 - 2026-12-21 · dung-video · Buena Vista Haunt Burbank v1 (29.3s, 4K) + caption
 - 2026-12-25: santa-morning v1 (30.8s) — bé ngủ dậy tìm quà Santa: thư + nói chuyện với Santa, tìm quà, mở quà. Bỏ cảnh nhà bừa bộn & nhảy trên giường; làm mờ tên trên phong bì.
+- 2026-12-25: santa-morning v2 (32.2s) — thêm cảnh bé phát hiện quà mặt bất ngờ; lời mẹ ('you may outgrow believing in Santa… you'll always be my little girls'); caption theo lời chủ kênh; làm mờ tên trên thư Santa ở hook.

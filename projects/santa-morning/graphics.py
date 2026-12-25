@@ -22,16 +22,17 @@ E.append(el(11.0, 13.7, 0, 380, '<div class="outline" style="text-align:center">
 # 13.7–16.9 giường bé — mặt y≈480–660, bên phải → chữ trên sàn y≈1450
 E.append(el(13.8, 16.9, 0, 1450, '<div class="outline" style="text-align:center">checking every spot…</div>', w=1080))
 # 16.9–19.3 hành lang — không chữ
-# 19.3–21.9 cầm hộp quà — mặt y≈180–600 → chữ trên giường y≈1500
-E.append(el(19.4, 21.9, 0, 1500, '<div class="pop" style="font-size:110px">FOUND IT!</div>', w=1080))
-E.append(el(19.7, 21.9, 860, 1380, heart(70, PASTEL["hong"]), rot=10))
-# 21.9–24.5 mở quà — không chữ
-# 24.5–27.1 hai chị em — mặt y≈360–780 → chữ dưới y≈1500
-E.append(el(24.6, 27.1, 0, 1500, '<div class="outline" style="text-align:center">one for little sis too 💕</div>', w=1080))
-# 27.1–30.83 kết · bé nhỏ cười — mặt y≈480–1200, hộp y≈1300+ → thẻ dưới
-T = 30.83
-E.append(el(27.4, T, 120, 1380, paper('<div class="hand big">merry christmas</div><div class="hand big">from our little family 🎄</div>'), rot=-2, w=840))
-E.append(el(28.0, T, 860, 1320, heart(80, PASTEL["hong"]), rot=12))
-E.append(el(28.2, T, 110, 1640, heart(60, PASTEL["bacha"]), rot=-14))
+# 19.3–23.3 bé phát hiện quà, mặt bất ngờ (đứng trên giường) — tay + quà y≈500–800, mặt y≈780–1000, chân y≈1720 → chữ trên quần y≈1380
+E.append(el(19.5, 23.3, 0, 1380, '<div class="pop" style="font-size:110px">FOUND IT!</div>', w=1080))
+E.append(el(19.8, 23.3, 860, 1280, heart(70, PASTEL["hong"]), rot=10))
+# 23.3–25.9 mở quà — mặt y≈180–600, gói búp bê y≈700–1300 → thẻ dưới y≈1480 (lời mẹ, phần 1)
+E.append(el(23.4, 25.9, 120, 1480, paper('<div class="hand big">you may outgrow</div><div class="hand big">believing in Santa one day…</div>'), rot=-2, w=840))
+# 25.9–28.5 hai chị em — mặt y≈360–780 → chữ dưới y≈1500
+E.append(el(26.0, 28.5, 0, 1500, '<div class="outline" style="text-align:center">one for little sis too 💕</div>', w=1080))
+# 28.5–32.23 kết · bé nhỏ cười — mặt y≈480–1200, hộp y≈1300+ → thẻ dưới (lời mẹ, phần 2)
+T = 32.23
+E.append(el(28.8, T, 120, 1380, paper('<div class="hand big">…but you\'ll always be</div><div class="hand big">my little girls ❤️</div>'), rot=-2, w=840))
+E.append(el(29.4, T, 860, 1320, heart(80, PASTEL["hong"]), rot=12))
+E.append(el(29.6, T, 110, 1640, heart(60, PASTEL["bacha"]), rot=-14))
 
 build(E, [], os.path.join(sys.argv[1], "overlay.html"))
