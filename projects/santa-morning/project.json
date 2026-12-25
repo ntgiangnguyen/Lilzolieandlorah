@@ -1,0 +1,20 @@
+{
+  "title": "Christmas morning — bé ngủ dậy đi tìm quà Santa",
+  "drive_folder": "16SYMGCQFdpYwSTZrUgCtfzldA_ojz5re",
+  "voice": {},
+  "sources": {
+    "IMG_2248.MOV": "1GB_y_f0TTGD0WF9Lim9EmSAufuJPrP2X",
+    "IMG_9618.MOV": "1pFLqtYQ9_lQbB7BKSNVhGEsowLGrxKxU",
+    "IMG_9599.MOV": "1VEBpj7GSsm3dRhg5WE9lqsJpafbRdb3J",
+    "IMG_2236.MOV": "1hLeV-o9rJFmCpDfa0WsZdlQA7XOswe3N",
+    "IMG_2243.MOV": "1SfrTVCquKDWfGLuO5PAEyVlXkbO34RyF",
+    "IMG_2245.MOV": "1I9dhhGjqfIp3xC8F4C2ZqE8OEeW3F07E",
+    "IMG_2246.MOV": "15E53mLVs4LLZGUXrCCVQrmrLEpc42F07",
+    "IMG_2249.MOV": "1PRoIjBkj5hXUfd4RHGfN70bCqnweu7L8",
+    "IMG_2250.MOV": "1uRL4Nrr5mZ2QPCoby6hhhIcnjyf2dWbs",
+    "IMG_2253.MOV": "13fNLFjDd80i47zqII2tAmkyw37O1ECjk",
+    "IMG_2255.MOV": "11x-bMS3iX39IvNA-YfX5CyW8FNkd-f1Q"
+  },
+  "ghi_chu": "Cảnh 02 (IMG_9618): làm mờ dòng 'From: <tên bé>' trên phong bì và chữ năm trên catalog (t=3–5.5s, trong lệnh ghép cuối). Cảnh 03 (IMG_9599): cắt chỉ lấy mặt + áo, tiếng bé nói +9 dB.",
+  "nhac": "python3 pipeline/music.py work/music/santa.wav 30.833 --bpm 84 --key F --seed 61 --mood calm --bells 0.3"
+}

@@ -24,3 +24,4 @@
 - 2026-12-21 · dung-video · Nhà Disney Burbank v1 (28.4s, 4K, chữ kiểu TikTok kênh) + caption
 - 2026-12-21 · dung-video · Burbank v2: hook 'The BEST Christmas house in Burbank?!'
 - 2026-12-21 · dung-video · Buena Vista Haunt Burbank v1 (29.3s, 4K) + caption
+- 2026-12-25: santa-morning v1 (30.8s) — bé ngủ dậy tìm quà Santa: thư + nói chuyện với Santa, tìm quà, mở quà. Bỏ cảnh nhà bừa bộn & nhảy trên giường; làm mờ tên trên phong bì.
