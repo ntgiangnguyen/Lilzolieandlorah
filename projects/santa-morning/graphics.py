@@ -42,10 +42,26 @@ sub(35.0, 36.5, 1560, '“Let me read it!”', 64)                         # "Đ
 sub(36.6, 41.1, 1480, 'little sis: “Thank you, Santa!” 🎅')            # "Cảm ơn ... ông già Noel"
 # 41.1–43.9 cầu thang — mặt chị y≈100–400 → y≈1550
 sub(41.2, 43.9, 1550, '“Santa knew I love puzzles!” 🧩')               # "Ông già ơi, biết là em thích đồ xếp hình"
-# 43.9–47.17 kết · hai chị em — mặt y≈360–780 → thẻ dưới (lời mẹ phần 2)
-T = 47.17
-E.append(el(44.1, T, 120, 1420, paper('<div class="hand big">…but you\'ll always be</div><div class="hand big">my little girls ❤️</div>'), rot=-2, w=840))
-E.append(el(44.6, T, 860, 1360, heart(80, PASTEL["hong"]), rot=12))
-E.append(el(44.8, T, 110, 1680, heart(60, PASTEL["bacha"]), rot=-14))
+# 43.9–49.6 khoe với bà — mặt bà y≈200–550, đầu bé y≈700–1100 → y≈1450
+sub(44.0, 46.6, 1450, '“Grandma! Santa gave me this!” 🎁')              # bé khoe quà ông già Noel cho
+sub(46.9, 49.6, 1450, 'Grandma: “Oh my goodness!”')                    # "Trời ơi"
+# Che mặt bà ngoại bằng sticker 🎅 — tâm mặt (x,y khung 1080x1920) dò theo thời gian trong cảnh 15 (bắt đầu 43.9s);
+# trước 46.9s chỉ thấy lưng/tóc bà ở mép trên. Nội suy tuyến tính, đổi vị trí mỗi 1/15 s.
+K = [(1.9, 150, 0), (2.25, 110, 15), (2.45, 260, 20), (2.6, 420, 20), (2.77, 600, 40), (3.27, 667, 100), (3.5, 600, 150), (3.77, 640, 220), (4.27, 833, 235), (4.77, 822, 285), (5.27, 783, 320), (5.7, 783, 320)]
+S0, R = 43.9, 265   # R = nửa cỡ sticker
+def at(t):
+    for (a, x0, y0), (b, x1, y1) in zip(K, K[1:]):
+        if a <= t <= b:
+            f = (t - a) / (b - a); return x0 + f * (x1 - x0), y0 + f * (y1 - y0)
+t = K[0][0]
+while t < K[-1][0]:
+    x, y = at(t)
+    E.append(el(S0 + t, S0 + t + 1/15 + 0.01, x - R, y - R, f'<div style="font-family:\'Noto Color Emoji\';font-size:{2*R*0.82:.0f}px;line-height:{2*R}px;width:{2*R}px;text-align:center">🎅</div>', cls="static"))
+    t += 1/15
+# 49.6–52.87 kết · hai chị em — mặt y≈360–780 → thẻ dưới (lời mẹ phần 2)
+T = 52.87
+E.append(el(49.8, T, 120, 1420, paper('<div class="hand big">…but you\'ll always be</div><div class="hand big">my little girls ❤️</div>'), rot=-2, w=840))
+E.append(el(50.3, T, 860, 1360, heart(80, PASTEL["hong"]), rot=12))
+E.append(el(50.5, T, 110, 1680, heart(60, PASTEL["bacha"]), rot=-14))
 
 build(E, [], os.path.join(sys.argv[1], "overlay.html"))
