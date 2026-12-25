@@ -20,6 +20,6 @@
     "IMG_2253.MOV": "13fNLFjDd80i47zqII2tAmkyw37O1ECjk",
     "IMG_2259.MOV": "1VPOVGONEm1TU5SO_CwXcZcuXeEVOgCK1"
   },
-  "ghi_chu": "v6 (58.1s, đoạn nói chuyện với Santa lấy nguyên câu, tăng tốc 1.5× giữ cao độ giọng): cảnh khoe bà giữ lại, mặt bà ngoại che bằng sticker 🎅 chạy theo mặt (graphics.py, K): nhịp nhanh, tiếng bé nói rõ (amb dynaudnorm + loudnorm -18, nhạc -27). Làm mờ: phong bì 9618 'From: <tên>' (460,460 480x500) + chữ năm catalog (110,220 380x220) t=2.7–4.7; thư Santa trên giường ở hook (820,1680 260x120) t<2.7. Thư bé cầm ở 2247/2252 nhòe, không đọc được. Phụ đề dịch từ nhận dạng giọng nói (faster-whisper, tiếng Việt), chỉ dùng câu nghe rõ.",
-  "nhac": "python3 pipeline/music.py work/music/santa.wav 58.067 --bpm 92 --key F --seed 61 --mood calm --bells 0.3"
+  "ghi_chu": "v7 (59.0s, cảnh hành lang 2246 để nguyên câu 'Ông già Noel giấu ở đâu rồi?'; đoạn nói chuyện với Santa lấy nguyên câu, tăng tốc 1.5× giữ cao độ giọng): cảnh khoe bà giữ lại, mặt bà ngoại che bằng sticker 🎅 chạy theo mặt (graphics.py, K): nhịp nhanh, tiếng bé nói rõ (amb dynaudnorm + loudnorm -18, nhạc -27). Làm mờ: phong bì 9618 'From: <tên>' (460,460 480x500) + chữ năm catalog (110,220 380x220) t=2.7–4.7; thư Santa trên giường ở hook (820,1680 260x120) t<2.7. Thư bé cầm ở 2247/2252 nhòe, không đọc được. Phụ đề dịch từ nhận dạng giọng nói (faster-whisper, tiếng Việt), chỉ dùng câu nghe rõ.",
+  "nhac": "python3 pipeline/music.py work/music/santa.wav 58.967 --bpm 92 --key F --seed 61 --mood calm --bells 0.3"
 }
