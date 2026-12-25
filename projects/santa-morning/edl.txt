@@ -6,7 +6,7 @@
 # Làm mờ tên: thư Santa ở hook/2252 (nếu đọc được), phong bì 9618 — xem lệnh ghép cuối trong project.json.
 01 IMG_2248.MOV 7.6 2.7 0 1
 02 IMG_9618.MOV 0.5 2.0 0 1
-03 IMG_9599.MOV 1.5 3.0 302:0:1556 1
+03 IMG_9599.MOV 0.0 12.3 302:0:1556 1.5
 04 IMG_2234.MOV 0.3 5.9 380:420:1400 1
 05 IMG_2236.MOV 3.3 1.4 0 1
 06 IMG_2243.MOV 0.0 2.4 0 1

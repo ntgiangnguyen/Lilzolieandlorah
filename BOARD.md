@@ -29,3 +29,4 @@
 - 2026-12-25: santa-morning v3 (52.9s) — nhanh hơn, đoạn chạy tìm quà tốc độ thường, thêm các câu bé nói (ống khói, mermaid, mẹ hỏi quà, con biết đọc, cảm ơn Santa, đồ xếp hình, khoe bà) có phụ đề tiếng Anh.
 - 2026-12-25: santa-morning v4 (47.2s) — bỏ cảnh khoe quà với bà ngoại (không để lộ mặt bà).
 - 2026-12-25: santa-morning v5 (52.9s) — đưa lại cảnh khoe quà với bà, che mặt bà bằng sticker 🎅 chạy theo mặt.
+- 2026-12-25: santa-morning v6 (58.1s) — đoạn bé nói chuyện với ông già Noel để nguyên câu, tăng tốc 1.5× (giữ giọng).
