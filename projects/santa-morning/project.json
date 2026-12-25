@@ -17,9 +17,8 @@
     "IMG_2252.MOV": "113ExPF0i4Y5-I5xGlkzcYAIc9u9Ugnv0",
     "IMG_2255.MOV": "11x-bMS3iX39IvNA-YfX5CyW8FNkd-f1Q",
     "IMG_2257.MOV": "1egKeAqN3NuKA_1WGhlgaJAI26A8gpJ8a",
-    "IMG_2259.MOV": "1VPOVGONEm1TU5SO_CwXcZcuXeEVOgCK1",
     "IMG_2253.MOV": "13fNLFjDd80i47zqII2tAmkyw37O1ECjk"
   },
-  "ghi_chu": "v3 (52.9s): nhịp nhanh, tiếng bé nói rõ (amb dynaudnorm + loudnorm -18, nhạc -27). Làm mờ: phong bì 9618 'From: <tên>' (460,460 480x500) + chữ năm catalog (110,220 380x220) t=2.7–4.7; thư Santa trên giường ở hook (820,1680 260x120) t<2.7. Thư bé cầm ở 2247/2252 nhòe, không đọc được. Phụ đề dịch từ nhận dạng giọng nói (faster-whisper, tiếng Việt), chỉ dùng câu nghe rõ.",
-  "nhac": "python3 pipeline/music.py work/music/santa.wav 52.867 --bpm 92 --key F --seed 61 --mood calm --bells 0.3"
+  "ghi_chu": "v4 (47.2s, bỏ cảnh bà ngoại): nhịp nhanh, tiếng bé nói rõ (amb dynaudnorm + loudnorm -18, nhạc -27). Làm mờ: phong bì 9618 'From: <tên>' (460,460 480x500) + chữ năm catalog (110,220 380x220) t=2.7–4.7; thư Santa trên giường ở hook (820,1680 260x120) t<2.7. Thư bé cầm ở 2247/2252 nhòe, không đọc được. Phụ đề dịch từ nhận dạng giọng nói (faster-whisper, tiếng Việt), chỉ dùng câu nghe rõ.",
+  "nhac": "python3 pipeline/music.py work/music/santa.wav 47.167 --bpm 92 --key F --seed 61 --mood calm --bells 0.3"
 }

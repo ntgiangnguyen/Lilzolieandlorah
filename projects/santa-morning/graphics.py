@@ -42,13 +42,10 @@ sub(35.0, 36.5, 1560, '“Let me read it!”', 64)                         # "Đ
 sub(36.6, 41.1, 1480, 'little sis: “Thank you, Santa!” 🎅')            # "Cảm ơn ... ông già Noel"
 # 41.1–43.9 cầu thang — mặt chị y≈100–400 → y≈1550
 sub(41.2, 43.9, 1550, '“Santa knew I love puzzles!” 🧩')               # "Ông già ơi, biết là em thích đồ xếp hình"
-# 43.9–49.6 khoe với bà — mặt bà y≈200–550, đầu bé y≈700–1100 → y≈1450
-sub(44.0, 46.6, 1450, '“Grandma! Santa gave me this!” 🎁')              # bé khoe quà ông già Noel cho
-sub(46.9, 49.6, 1450, 'Grandma: “Oh my goodness!”')                    # "Trời ơi"
-# 49.6–52.87 kết · hai chị em — mặt y≈360–780 → thẻ dưới (lời mẹ phần 2)
-T = 52.87
-E.append(el(49.8, T, 120, 1420, paper('<div class="hand big">…but you\'ll always be</div><div class="hand big">my little girls ❤️</div>'), rot=-2, w=840))
-E.append(el(50.3, T, 860, 1360, heart(80, PASTEL["hong"]), rot=12))
-E.append(el(50.5, T, 110, 1680, heart(60, PASTEL["bacha"]), rot=-14))
+# 43.9–47.17 kết · hai chị em — mặt y≈360–780 → thẻ dưới (lời mẹ phần 2)
+T = 47.17
+E.append(el(44.1, T, 120, 1420, paper('<div class="hand big">…but you\'ll always be</div><div class="hand big">my little girls ❤️</div>'), rot=-2, w=840))
+E.append(el(44.6, T, 860, 1360, heart(80, PASTEL["hong"]), rot=12))
+E.append(el(44.8, T, 110, 1680, heart(60, PASTEL["bacha"]), rot=-14))
 
 build(E, [], os.path.join(sys.argv[1], "overlay.html"))
